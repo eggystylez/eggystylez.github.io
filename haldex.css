@@ -1,101 +1,16 @@
-@font-face{font-family:Exo;src:url(exo.woff2);font-display:swap}
-*{box-sizing:border-box}
-[hidden]{display:none!important}
-:root{--accent:#ff545b;--muted:#b3b6c1;--line:#2e3037;color-scheme:dark}
-body{margin:0;background:#0b0c0f;color:#f8f8fa;font:16px/1.55 Exo,Arial,sans-serif}
-.wrap{width:min(1140px,90%);margin:auto}
-header,footer{background:#08090b;border-bottom:1px solid #25262a}
-nav,footer .wrap,.heading,.version,.actions{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
-nav,footer .wrap{min-height:80px;color:#c6c7ce;font-size:14px;gap:32px}
-nav a:first-child,footer a{margin-right:auto}
-nav svg{width:166px;display:block}
-a{color:inherit;text-decoration:none}
-a[href]:hover,summary:hover{color:var(--accent)}
-a:focus-visible,summary:focus-visible,label:focus-within{outline:2px solid white;outline-offset:4px}
-.hero{background:radial-gradient(ellipse 42% 75% at 75% 53%,#16484f,transparent),linear-gradient(112deg,#090a0d 25%,#13191f);border-bottom:1px solid #253038}
-.intro{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:16px;padding:38px 0}
-.tag{font:bold 13px monospace;letter-spacing:2px;text-transform:uppercase;color:var(--accent)}
-.tag:before{content:"";display:inline-block;width:27px;height:11px;margin-right:12px;background:repeating-linear-gradient(90deg,#ff313b 0 5px,transparent 5px 9px);transform:skew(-24deg)}
-h1,h2,h3{margin:0;line-height:1.13;letter-spacing:-.035em}
-h1{font:italic 900 clamp(48px,5.45vw,80px)/1 Arial;letter-spacing:-.055em;margin:20px 0}
-h1 span{color:#ff353e}
-p,li{color:var(--muted)}
-.copy p{font-size:18px;max-width:455px;margin:0 0 28px}
-.actions{gap:12px}
-.btn{display:inline-flex;position:relative;align-items:center;justify-content:center;gap:9px;padding:14px 20px;min-height:48px;border-radius:8px;font-weight:700;font-size:15px;border:1px solid #44454c;background:#191a20;cursor:pointer}
-.btn svg{width:19px;height:19px}
-.btn:hover{border-color:var(--accent)}
-.primary{background:#d71b29;border-color:#ef3340}
-a.primary[href]:hover{background:#e9212f;color:white}
-#bench{display:inline-block;margin-top:22px;font-size:15px;color:#c6cbd6}
-#bench:hover{color:white;text-decoration:underline;text-underline-offset:5px}
-figure{margin:0;position:relative}
-figure img{display:block;width:100%;height:auto;filter:drop-shadow(0 26px 18px #0009)}
-figcaption{position:absolute;bottom:2%;right:5%;font-size:13px;color:#a8b7bd}
-#updates,#guide{padding:44px 0}
-.heading{justify-content:space-between;margin-bottom:24px}
-.heading a,#local{font-size:15px;color:var(--accent)}
-.heading a:hover,#local:hover{text-decoration:underline;text-underline-offset:4px}
-h2{font-size:clamp(29px,3vw,42px)}
-h3{font-size:21px}
-.version h3{font-size:30px}
-.version span{color:#ffcd83;background:#35291d;border-radius:6px;padding:3px 9px;font-size:14px}
-time,.spec,footer{font-size:14px;color:#adafba}
-article,details{border:1px solid var(--line);border-radius:16px;background:#14151a}
-article{display:grid;grid-template-columns:1fr 1fr;padding:30px;gap:30px}
-article p{margin:13px 0 20px;max-width:52ch}
-.check{border-left:1px solid #34353d;padding-left:30px;min-width:0}
-.check p{font-size:15px}
-.check .btn{padding:11px 18px;background:#262831}
+/* Common file-check panel for both controllers. */
+#updates article{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px}
+.release{min-width:0}
+.release p{max-width:52ch;margin-bottom:20px}
+.check{border-left:1px solid var(--line);padding-left:28px;min-width:0}
+.check p{font-size:15px;margin-bottom:20px}
+.check .btn{min-height:46px;padding:11px 18px;background:#262831}
 #ota{position:absolute;width:1px;height:1px;opacity:0}
 #result:not(:empty){display:block;font-size:15px;margin-top:15px;color:#ffcb85}
 #result[data-state=match]{color:#70e1b5}
-details{padding:18px 26px;margin-top:12px;border-radius:12px}
-summary{font-weight:600;cursor:pointer}
-details p{max-width:75ch}
-code{font-size:14px;display:block;overflow-wrap:anywhere;user-select:all;color:#bdc6d5}
-ol{max-width:840px;padding-left:1.3em;margin:22px 0}
-li{margin:12px 0;padding-left:5px}
-li::marker{font-weight:700;color:var(--accent)}
-footer{border-top:1px solid #25262a}
-@media(max-width:965px){
-  .intro{grid-template-columns:1.1fr 1fr}
-  .btn{padding:12px 14px}
-  .copy p{font-size:17px}
-  article{padding:22px;gap:22px}
-  .check{padding-left:22px}
-  nav{gap:20px}
-}
+#result[data-state=wrong]{color:#ff9790}
+#result[data-state=computed]{color:#dddfe3}
 @media(max-width:820px){
-  .intro{display:flex;flex-direction:column;gap:0;text-align:center;padding:34px 0}
-  .copy{display:contents}
-  .tag{order:-3}h1{order:-2;margin:13px 0 0;font-size:clamp(41px,10.8vw,60px)}
-  figure{order:-1;width:min(87%,360px);margin-bottom:20px}
-  .hero{background:radial-gradient(ellipse 75% 32% at 50% 40%,#17444a,transparent),#0e1014}
-  figcaption{font-size:12px;bottom:0;right:0}
-  .copy p{margin-bottom:20px;font-size:16px}
-  .copy .actions{justify-content:center}
-  #bench{margin-top:16px}
-  article{grid-template-columns:1fr}
+  #updates article{grid-template-columns:1fr;gap:22px}
   .check{border-left:0;border-top:1px solid var(--line);padding:22px 0 0}
-  #updates,#guide{padding:32px 0}
-  nav,footer .wrap{min-height:65px;font-size:13px;gap:12px}
-  nav svg{width:137px}
-  nav a:nth-child(n+3){display:none}
-  .heading{gap:9px;margin-bottom:18px}
-  article,details{padding:18px}
-  .version{gap:9px}
-  .version h3{font-size:25px}
-  .spec{font-size:13px}
 }
-@media(max-width:455px){
-  .copy .actions{width:100%;display:grid;grid-template-columns:1fr 1fr;gap:8px}
-  .copy .btn{font-size:14px;line-height:1.25;padding:10px 6px;gap:5px;min-height:54px}
-  .btn svg{width:16px;flex-shrink:0}
-  #bench{font-size:14px}
-  .check .actions{gap:18px}
-  .version time{flex-basis:100%}
-}
-
-/* KULT brand accents; functional status colors unchanged. */
-nav .brand-logo{height:auto;display:block}h1 span,.tag{color:#ffb800}.tag:before{background:repeating-linear-gradient(90deg,#ffb800 0 5px,transparent 5px 9px)}

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1360" height="580" viewBox="96 279 1360 580" role="img" aria-labelledby="name">
+  <title id="name">KULT Engineering</title>
+  <g id="KULT" fill="#FFFFFF">
+    <path id="KULT-K" d="M231 301 H361 L322 436 L439 301 H577 L420 482 L500 669 H351 L296 523 L254 669 H124 Z"/>
+    <path id="KULT-U" d="M587 301 H717 L656 511 C645 549 656 563 681 563 C706 563 718 546 728 511 L789 301 H916 L854 514 C824 617 757 679 648 679 C548 679 497 613 527 507 Z"/>
+    <path id="KULT-L" d="M937 301 H1067 L993 556 H1125 L1092 669 H830 Z"/>
+    <path id="KULT-T" d="M1133 301 H1433 L1403 404 H1318 L1241 669 H1111 L1188 404 H1103 Z"/>
+  </g>
+  <g id="ENGINEERING" transform="translate(118 714) scale(1.54)" fill="#FFB800" fill-rule="evenodd">
+    <path id="ENGINEERING-1-E" transform="translate(0 0)" d="M20 0 H83 L79 15 H35 L31 27 H71 L67 42 H27 L23 55 H68 L64 70 H0 Z"/>
+    <path id="ENGINEERING-2-N" transform="translate(74 0)" d="M20 0 H39 L67 43 L79 0 H98 L78 70 H60 L31 26 L19 70 H0 Z"/>
+    <path id="ENGINEERING-3-G" transform="translate(164 0)" d="M88 10 L76 24 C70 18 62 15 52 15 C35 15 21 27 21 43 C21 52 28 57 41 57 C47 57 53 56 58 54 L61 44 H42 L46 30 H83 L74 62 C64 68 51 72 39 72 C14 72 0 62 0 44 C0 17 24 -2 53 -2 C69 -2 80 2 88 10 Z"/>
+    <path id="ENGINEERING-4-I" transform="translate(244 0)" d="M20 0 H40 L20 70 H0 Z"/>
+    <path id="ENGINEERING-5-N" transform="translate(274 0)" d="M20 0 H39 L67 43 L79 0 H98 L78 70 H60 L31 26 L19 70 H0 Z"/>
+    <path id="ENGINEERING-6-E" transform="translate(362 0)" d="M20 0 H83 L79 15 H35 L31 27 H71 L67 42 H27 L23 55 H68 L64 70 H0 Z"/>
+    <path id="ENGINEERING-7-E" transform="translate(436 0)" d="M20 0 H83 L79 15 H35 L31 27 H71 L67 42 H27 L23 55 H68 L64 70 H0 Z"/>
+    <path id="ENGINEERING-8-R" transform="translate(510 0)" d="M20 0 H61 C78 0 88 7 87 20 C86 32 77 40 63 44 L77 70 H55 L43 47 H26 L19 70 H0 Z M35 15 L30 32 H53 C62 32 67 28 67 22 C67 17 63 15 56 15 Z"/>
+    <path id="ENGINEERING-9-I" transform="translate(596 0)" d="M20 0 H40 L20 70 H0 Z"/>
+    <path id="ENGINEERING-10-N" transform="translate(626 0)" d="M20 0 H39 L67 43 L79 0 H98 L78 70 H60 L31 26 L19 70 H0 Z"/>
+    <path id="ENGINEERING-11-G" transform="translate(716 0)" d="M88 10 L76 24 C70 18 62 15 52 15 C35 15 21 27 21 43 C21 52 28 57 41 57 C47 57 53 56 58 54 L61 44 H42 L46 30 H83 L74 62 C64 68 51 72 39 72 C14 72 0 62 0 44 C0 17 24 -2 53 -2 C69 -2 80 2 88 10 Z"/>
+  </g>
+</svg>

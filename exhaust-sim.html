@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'none'; form-action 'none'; object-src 'none'; base-uri 'none'">
+  <title>Симулятор заслонок · KULT Exhaust MQB</title>
+  <link rel="stylesheet" href="site.css">
+  <link rel="stylesheet" href="exhaust-sim.css">
+  <script defer src="exhaust-sim.js"></script>
+</head>
+<body>
+<header class="site-header">
+  <nav class="wrap" aria-label="Продукты KULT">
+    <a class="brand" href="index.html" aria-label="KULT Engineering — все устройства"><img class="brand-logo" src="engineering.svg" width="136" height="58" alt="KULT Engineering"></a>
+    <a href="dash.html">Dash</a>
+    <a href="haldex.html">Haldex</a>
+    <a href="exhaust.html" aria-current="true">Exhaust</a>
+  </nav>
+</header>
+  <nav class="wrap crumbs" aria-label="Навигация"><a href="index.html">Устройства</a><a href="exhaust.html">KULT Exhaust</a><span aria-current="page">Симулятор</span></nav>
+  <main class="wrap">
+    <div class="title">
+      <h1>KULT <span>Exhaust</span></h1>
+      <button id="reset" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11a9 9 0 1 1 2.4 7M3 5v6h6"/></svg>Сбросить</button>
+    </div>
+    <p class="intro">Симулятор MQB показывает расчётные команды для двух заслонок. Данные условные, связи с автомобилем нет.</p>
+    <noscript>Для запуска симулятора включите JavaScript в браузере.</noscript>
+    <div class="bench" hidden>
+      <section class="pair" aria-label="Положение заслонок">
+        <div class="channel" id="channel1">
+          <h2>Заслонка 1</h2>
+          <div class="valve" aria-hidden="true"><div class="bore"><div class="plate"></div><div class="shaft"></div></div></div>
+          <div role="status" aria-atomic="true" aria-label="Заслонка 1">
+            <strong id="output1"></strong><span id="why1"></span>
+          </div>
+        </div>
+        <div class="channel" id="channel2">
+          <h2>Заслонка 2</h2>
+          <div class="valve" aria-hidden="true"><div class="bore"><div class="plate"></div><div class="shaft"></div></div></div>
+          <div role="status" aria-atomic="true" aria-label="Заслонка 2">
+            <strong id="output2"></strong><span id="why2"></span>
+          </div>
+        </div>
+        <div class="examples">
+          <button type="button" id="sweep" title="Пример разгона в D с обеими заслонками в режиме «Авто»">Разгон в D</button>
+          <button type="button" id="loss" aria-pressed="false">Потеря CAN</button>
+        </div>
+      </section>
+      <form class="controls" aria-label="Условия симуляции" autocomplete="off">
+        <fieldset>
+          <legend>Селектор коробки</legend>
+          <div class="switches gear">
+            <label><input id="gear-p" type="radio" name="gear" value="P"><span>P</span></label>
+            <label><input id="gear-r" type="radio" name="gear" value="R"><span>R</span></label>
+            <label><input id="gear-n" type="radio" name="gear" value="N"><span>N</span></label>
+            <label><input id="gear-d" type="radio" name="gear" value="D" checked><span>D</span></label>
+            <label><input id="gear-s" type="radio" name="gear" value="S"><span>S</span></label>
+            <label><input id="gear-m" type="radio" name="gear" value="M"><span>M</span></label>
+            <label><input id="gear-e" type="radio" name="gear" value="E"><span>E</span></label>
+          </div>
+        </fieldset>
+        <div class="slider">
+          <label for="rpm">Обороты</label><output id="rpm-value" for="rpm"></output>
+          <input type="range" id="rpm" min="0" max="8000" step="50" value="3200">
+        </div>
+        <div class="slider">
+          <label for="pedal">Педаль газа</label><output id="pedal-value" for="pedal"></output>
+          <input type="range" id="pedal" min="0" max="100" value="25">
+        </div>
+        <fieldset>
+          <legend>Заслонка 1</legend>
+          <div class="switches">
+            <label><input id="mode-auto" type="radio" name="mode1" value="auto" checked><span>Авто</span></label>
+            <label><input id="mode-open" type="radio" name="mode1" value="open"><span>Открыть</span></label>
+            <label><input id="mode-close" type="radio" name="mode1" value="close"><span>Закрыть</span></label>
+            <label><input id="mode-release" type="radio" name="mode1" value="release"><span>Откл.</span></label>
+          </div>
+        </fieldset>
+        <fieldset>
+          <legend>Заслонка 2</legend>
+          <div class="switches">
+            <label><input id="mode2-auto" type="radio" name="mode2" value="auto" checked><span>Авто</span></label>
+            <label><input id="mode2-open" type="radio" name="mode2" value="open"><span>Открыть</span></label>
+            <label><input id="mode2-close" type="radio" name="mode2" value="close"><span>Закрыть</span></label>
+            <label><input id="mode2-release" type="radio" name="mode2" value="release"><span>Откл.</span></label>
+          </div>
+        </fieldset>
+      </form>
+    </div>
+    <section class="rules" aria-labelledby="rules-title">
+      <h2 id="rules-title">Как работает «Авто»</h2>
+      <p>Меняйте обороты и положение педали. Для открытия достаточно одного условия.</p>
+      <dl>
+        <div><dt>Заслонка 1</dt><dd>От 2 600 об/мин, от 55% газа или при выборе S либо M.</dd></div>
+        <div><dt>Заслонка 2</dt><dd>От 3 700 об/мин или от 80% газа.</dd></div>
+      </dl>
+      <details>
+        <summary>Почему заслонки закрываются с задержкой?</summary>
+        <p>Чтобы заслонки не переключались слишком часто, порог возврата ниже порога открытия на 200 об/мин и 3 процентных пункта педали. Когда все условия открытия исчезают, первая заслонка остаётся открытой ещё 1,2 с, вторая — 1,8 с.</p>
+        <p>В режиме «Откл.», при потере данных CAN, на оборотах ниже 500 об/мин и в положениях P, R, N симулятор снимает команду. Положение заслонки в этом случае неизвестно.</p>
+      </details>
+    </section>
+  </main>
+</body>
+</html>

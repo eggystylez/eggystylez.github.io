@@ -2,10 +2,11 @@
 ;(() => {
   'use strict'
   const products = {
-    golf: ['Volkswagen', 'Golf 7', 'KULT Dash', 'MQB', 'Дисплей в центральном дефлекторе. Слева — приборы, справа — регулируемый поток воздуха.', 'Центральный дефлектор'],
-    porsche: ['Porsche', '992', 'KULT Dash', 'MG1', 'Концепт корпуса с круглым дисплеем 1,85″. На экране — показания из симулятора Porsche.', 'Концепт корпуса'],
-    supra: ['Toyota', 'GR Supra', 'KULT Dash', 'A90', 'Вертикальный дисплей в левой части рамки. Показан первый вариант корпуса с задней панелью B.', 'Рамка V1 · вариант B'],
-    haldex: ['KULT', 'Haldex', 'Контроллер', 'Gen 5', 'Корпус V6 для контроллера полного привода. Поверните модель, чтобы рассмотреть крышку и кабельные вводы.', 'Корпус V6']
+    golf: ['Volkswagen Golf 7','Центральный дефлектор'],
+    porsche: ['Porsche 992','Концепт корпуса'],
+    supra: ['Toyota GR Supra','Рамка V1 · вариант B'],
+    haldex: ['KULT Haldex','Корпус V6'],
+    exhaust: ['KULT Exhaust','Плата MQB · R0.2']
   }
   const paths = {
     cube:'M12 2 3 7v10l9 5 9-5V7L12 2Zm-9 5 9 5 9-5m-9 5v10',
@@ -33,7 +34,7 @@
     const play=find('play'), hint=find('view-hint')
     let frame=first, timer=null, drag=null, loading=false, ready=false
     still.src=product+'-view.webp'
-    still.alt=products[product][0]+' '+products[product][1]+' · '+products[product][5]
+    still.alt=products[product].join(' · ')
     slider.setAttribute('aria-description',still.alt+'. Поверните стрелками, Home возвращает первый ракурс.')
     function paint() {
       slider.setAttribute('aria-valuenow',String(frame*7.5))
@@ -119,11 +120,11 @@
     return {stop,angle:()=>frame}
   }
   function show(product,angle=0,onClose) {
-    const [make,model,,,,note]=products[product]
+    const [name,note]=products[product]
     const modal=document.createElement('dialog')
     modal.className='viewer-dialog'
     modal.setAttribute('aria-labelledby','model-title')
-    modal.innerHTML='<div class="turntable"></div><div class="model-info"><h2 id="model-title">'+make+' '+model+'</h2><span>'+note+'</span></div>'
+    modal.innerHTML='<div class="turntable"></div><div class="model-info"><h2 id="model-title">'+name+'</h2><span>'+note+'</span></div>'
     document.body.append(modal)
     const big=viewer(modal.querySelector('.turntable'),product,angle,true)
     modal.onclose=()=>{
@@ -138,23 +139,16 @@
     target.insertAdjacentHTML('afterbegin',icon('cube'))
     btn.onclick=()=>show(btn.dataset.view)
   }
-  const area=document.getElementById('showcase')
-  if(!area) return
-  let current=viewer(area,'golf',0)
-  const picks=document.querySelectorAll('.pick')
-  for (const pick of picks) {
-    pick.onclick=()=>{
-      current.stop()
-      const id=pick.dataset.product
-      const [make,model,family,series,description]=products[id]
-      for(const other of picks) other.setAttribute('aria-pressed',String(other===pick))
-      document.getElementById('family').innerHTML=family+' <span>'+series+'</span>'
-      document.getElementById('product').innerHTML=make+'<br><span>'+model+'</span>'
-      document.getElementById('caption').textContent=description
-      document.querySelector('.open-device').href=id+'.html'
-      document.querySelector('.update-device').href=id+'.html#updates'
-      current=viewer(area,id,0)
-      if (area.getBoundingClientRect().top<0) document.querySelector('.studio').scrollIntoView({block:'start'})
+  for (const stage of document.querySelectorAll('[data-turntable]')) {
+    viewer(stage,stage.dataset.turntable,0)
+  }
+  // Preserve old catalogue bookmarks while keeping the new links useful without JS.
+  if(document.documentElement.classList.contains('catalog')) {
+    const followBookmark = () => {
+      const id=location.hash.slice(1)
+      if(Object.hasOwn(products,id)) location.replace(id+'.html')
     }
+    window.addEventListener('hashchange',followBookmark)
+    followBookmark()
   }
 })()

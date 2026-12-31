@@ -1,6 +1,5 @@
 const $=s=>document.querySelector(s)
 for(const a of document.querySelectorAll('.sim')) a.href=simFile
-$('#wave').innerHTML=Array.from({length:48},(_,i)=>`<path d="M 260 540 C 810 ${520-i*7},960 ${-110+i*15},1560 ${120+i*5}" fill="none" stroke="#fa2134" opacity="${i===15?.85:.16}" />`).join('')
 // Drive the same offline WebAssembly modules as the stand-alone simulators.
 // MG1 uses absolute time and profile-specific page order. A90 and MQB use deltas.
 const cv=$('canvas'), ctx=cv.getContext('2d')

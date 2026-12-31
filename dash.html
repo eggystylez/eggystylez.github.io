@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="ru" class="catalog">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>KULT Dash — Выбор автомобиля</title>
+  <meta name="description" content="Выберите дисплей KULT Dash для Volkswagen Golf 7, Porsche 992 или Toyota GR Supra.">
+  <link rel="stylesheet" href="site.css">
+  <link rel="stylesheet" href="views.css">
+  <meta http-equiv="Content-Security-Policy" content="connect-src 'none'; form-action 'none'; base-uri 'none'; object-src 'none'">
+  <script defer src="views.js"></script>
+</head>
+<body>
+<header class="site-header">
+  <nav class="wrap" aria-label="Продукты KULT">
+    <a class="brand" href="index.html" aria-label="KULT Engineering — все устройства"><img class="brand-logo" src="engineering.svg" width="136" height="58" alt="KULT Engineering"></a>
+    <a href="dash.html" aria-current="true">Dash</a>
+    <a href="haldex.html">Haldex</a>
+    <a href="exhaust.html">Exhaust</a>
+  </nav>
+</header>
+<main class="wrap picker">
+  <nav class="wrap crumbs" aria-label="Навигация"><a href="index.html">Устройства</a><span aria-current="page">KULT Dash</span></nav>
+  <h1>Выберите автомобиль</h1>
+  <div class="models">
+    <div class="choice">
+      <a class="card" href="golf.html" aria-labelledby="label-golf" aria-describedby="hint-golf">
+        <div class="stage"><img src="golf-view.webp" alt="" width="960" height="560"></div>
+        <div class="summary">
+          <h2 id="label-golf">Volkswagen <span>Golf 7</span></h2>
+          <p id="hint-golf">Дисплей в центральном дефлекторе</p>
+          <div class="meta"><span>MQB</span><i aria-hidden="true"></i><span id="golf-version">v0.8.12</span><svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></div>
+        </div>
+      </a>
+      <button type="button" class="view-shortcut" data-view="golf" aria-label="Дисплей Golf 7 в 3D" aria-haspopup="dialog">3D</button>
+    </div>
+    <div class="choice">
+      <a class="card" href="porsche.html" aria-labelledby="label-porsche" aria-describedby="hint-porsche">
+        <div class="stage"><img src="porsche-view.webp" alt="" width="960" height="560"></div>
+        <div class="summary">
+          <h2 id="label-porsche">Porsche <span>992</span></h2>
+          <p id="hint-porsche">Круглый дисплей 1,85″ · Концепт корпуса</p>
+          <div class="meta"><span>MG1</span><i aria-hidden="true"></i><span id="porsche-version">v0.7.5</span><svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></div>
+        </div>
+      </a>
+      <button type="button" class="view-shortcut" data-view="porsche" aria-label="Концепт корпуса Porsche 992 в 3D" aria-haspopup="dialog">3D</button>
+    </div>
+    <div class="choice">
+      <a class="card" href="supra.html" aria-labelledby="label-supra" aria-describedby="hint-supra">
+        <div class="stage"><img src="supra-view.webp" alt="" width="960" height="560"></div>
+        <div class="summary">
+          <h2 id="label-supra">Toyota <span>GR Supra</span></h2>
+          <p id="hint-supra">Вертикальный дисплей в рамке</p>
+          <div class="meta"><span>A90</span><i aria-hidden="true"></i><span id="supra-version">v0.7.20</span><svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></div>
+        </div>
+      </a>
+      <button type="button" class="view-shortcut" data-view="supra" aria-label="Дисплей Toyota GR Supra в 3D" aria-haspopup="dialog">3D</button>
+    </div>
+  </div>
+  <div class="candidate"><a href="golf.html#candidate">Golf 7 · Тестовая 1.0.0-rc2 ↗</a></div>
+</main>
+<footer class="site-footer"><div class="wrap"><a href="index.html">← Все устройства</a><span><a href="THIRD-PARTY-NOTICES.txt">Лицензии компонентов</a></span></div></footer>
+</body>
+</html>

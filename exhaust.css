@@ -1,0 +1,9 @@
+dl{margin:0;max-width:380px;color:var(--muted)}
+dl div{display:flex;justify-content:space-between;align-items:center;border-top:1px solid var(--line);padding:10px 0}
+dd{margin:0;color:white;font-weight:600}
+.check .btn:hover{border-color:var(--gold)}
+.check .actions{gap:12px}
+#filename{flex:1;overflow-wrap:anywhere;min-width:90px}
+.sum{display:block;color:#ced1d9;font-size:14px;margin:16px 0 5px}
+#expected{border-radius:7px;border:1px solid #494b52;background:#0d0e11;padding:11px 12px;width:100%;color:white;font:16px monospace}
+#expected:focus-visible{outline:2px solid var(--gold);outline-offset:2px}

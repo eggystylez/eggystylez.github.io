@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'none'; form-action 'none'; object-src 'none'; base-uri 'none'">
+  <title>KULT Exhaust MQB · Симулятор и обновления</title>
+  <meta name="description" content="Плата KULT Exhaust MQB в 3D, симулятор двух выхлопных заслонок и проверка контрольной суммы прошивки.">
+  <link rel="stylesheet" href="site.css">
+  <link rel="stylesheet" href="haldex.css">
+  <link rel="stylesheet" href="views.css">
+  <link rel="stylesheet" href="exhaust.css">
+  
+  <script defer src="views.js"></script>
+  <script defer src="exhaust-data.js"></script>
+  <script defer src="exhaust.js"></script>
+</head>
+<body>
+<header class="site-header">
+  <nav class="wrap" aria-label="Продукты KULT">
+    <a class="brand" href="index.html" aria-label="KULT Engineering — все устройства"><img class="brand-logo" src="engineering.svg" width="136" height="58" alt="KULT Engineering"></a>
+    <a href="dash.html">Dash</a>
+    <a href="haldex.html">Haldex</a>
+    <a href="exhaust.html" aria-current="true">Exhaust</a>
+  </nav>
+</header>
+<main>
+  <nav class="wrap crumbs" aria-label="Навигация"><a href="index.html">Устройства</a><span aria-current="page">KULT Exhaust</span></nav>
+  <section class="hero" aria-labelledby="product">
+    <div class="wrap intro">
+      <div class="copy">
+        <div class="tag">MQB · Плата R0.2</div>
+        <h1 id="product">KULT <span>Exhaust</span></h1>
+        <p>Контроллер двух выхлопных заслонок. Измените обороты и положение педали газа в симуляторе, чтобы увидеть, когда откроется каждая заслонка.</p>
+        <div class="actions">
+          <a class="btn primary" id="sim" href="exhaust-sim.html">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 4v16l13-8Z" stroke-linejoin="round"/></svg>Симулятор
+          </a>
+          <a class="btn" href="#updates">Обновления<svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" fill="none" aria-hidden="true"><path d="M12 3v17m-7-7 7 7 7-7" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        </div>
+      </div>
+      <div class="turntable" data-turntable="exhaust">
+        <img src="exhaust-view.webp" width="960" height="560" alt="Плата контроллера KULT Exhaust MQB R0.2">
+      </div>
+    </div>
+  </section>
+  <div class="wrap">
+    <section id="updates" aria-labelledby="center">
+      <div class="heading"><h2 id="center">Центр обновлений</h2></div>
+      <noscript>Для сравнения файлов и работы симулятора нужен JavaScript.</noscript>
+      <article>
+        <div class="release">
+          <div class="version"><h3 id="version">Прошивка</h3><span id="channel">В разработке</span></div>
+          <p id="changes">В каталоге пока нет прошивок для установки. Логику обоих каналов можно проверить в симуляторе без подключения к автомобилю.</p>
+          <dl>
+            <div><dt>Плата</dt><dd>MQB · R0.2</dd></div>
+            <div><dt>Модуль</dt><dd>ESP32-C5</dd></div>
+          </dl>
+        </div>
+        <div class="check">
+          <h3>Проверка файла</h3>
+          <p>Выберите файл .bin и вставьте SHA-256 из комплекта для сравнения. Файл остаётся на вашем устройстве.</p>
+          <div class="actions">
+            <label class="btn" for="ota"><input type="file" id="ota" accept=".bin">Выбрать файл</label>
+            <span id="filename" class="spec">Файл не выбран</span>
+          </div>
+          <label class="sum" for="expected">Ожидаемая сумма SHA-256</label>
+          <input id="expected" placeholder="64 символа" autocomplete="off" spellcheck="false">
+          <output id="result" for="ota expected" aria-live="polite"></output>
+        </div>
+      </article>
+      <details id="history" hidden><summary>Предыдущие версии</summary><div id="archive"></div></details>
+      <details id="file-guide">
+        <summary>Как проверить прошивку</summary>
+        <p>Сверьте название устройства и ревизию платы с описанием выпуска. Для сравнения выберите файл и укажите контрольную сумму из того же комплекта. Совпадение подтверждает, что содержимое файла соответствует указанной сумме. Совместимость с контроллером проверяйте отдельно.</p>
+      </details>
+    </section>
+  </div>
+</main>
+<footer class="site-footer"><div class="wrap"><a href="index.html">← Все устройства</a><span>KULT Engineering</span></div></footer>
+</body>
+</html>

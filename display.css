@@ -1,82 +1,19 @@
-@font-face{font-family:Exo;src:url(exo.woff2)}
-*{box-sizing:border-box}body{margin:0;background:#0b0c0f;color:#f7f7fa;font:16px/1.55 Exo,Arial,sans-serif}a,button{color:inherit;text-decoration:none;font:inherit;cursor:pointer;background:none;border:0;padding:0}a:hover,button:hover,summary:hover{color:#ff5359}
-.wrap{width:min(1140px,90%);margin:auto}header,footer{background:#08090b;border-bottom:1px solid #25262a}nav,.row,.actions,.control,footer div{display:flex;align-items:center;gap:22px}nav,footer div{height:80px;justify-content:space-between}nav svg{width:166px}nav a,footer{font-size:14px;color:#c6c7ce}nav .row{gap:34px}
-.hero{position:relative;overflow:hidden;background:radial-gradient(ellipse 47% 80% at 78% 56%,#571119,transparent),linear-gradient(110deg,#090a0d,#15151a);border-bottom:1px solid #312326}
-#wave{position:absolute;width:100%;height:100%;pointer-events:none}
-.grid{display:grid;grid-template-columns:1fr 1fr;align-items:center;position:relative;padding:60px 0 40px;gap:28px}
-.tag{font:bold 12px monospace;color:#ff4249;letter-spacing:2px;text-transform:uppercase}
-.tag:before{content:"";display:inline-block;width:27px;height:11px;margin-right:12px;background:repeating-linear-gradient(90deg,#ff313b 0 5px,transparent 5px 9px);transform:skew(-24deg)}
-h1,h2,h3{margin:0;line-height:1.12;letter-spacing:-.045em}h1{font:italic 900 clamp(48px,5.5vw,86px)/1 Arial;letter-spacing:-.065em;margin:22px 0}h1 span{color:#ff353e}p,li,small,footer{color:#aaadb8}p{max-width:445px;font-size:18px;margin:16px 0 30px}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:14px 21px;border-radius:8px;font-weight:700;font-size:15px;border:1px solid #44454c;background:#18191ec9;white-space:nowrap}
-.primary{background:#e8212d;border-color:#ed343d;color:white}.primary:hover{background:#ff3843;color:white}.actions{gap:12px;flex-wrap:wrap}
+/* Preserve each physical aspect ratio, with common controls for all three displays. */
+.preview{width:100%;margin:auto}
 .device{width:min(100%,514px);margin:auto;padding:16px;border-radius:26px;background:linear-gradient(150deg,#27292f,#07080a 38%,#121317);border:1px solid #55565c;box-shadow:0 5px #030304,0 22px 48px #000b,inset 0 1px #ffffff38}
-canvas{width:100%;display:block;touch-action:none;border-radius:9px;cursor:grab;background:black}
-.control{justify-content:center;margin-top:24px;font-size:14px}.control button{border:1px solid #ffffff38;border-radius:50%;width:34px;height:34px;font:23px Arial}.control span{min-width:154px;text-align:center}
-section{padding:50px 0}h2{font-size:clamp(30px,3vw,42px)}.between{justify-content:space-between;flex-wrap:wrap}.link{color:#ff5159;font-size:15px}
-article,details{border:1px solid #2b2d34;border-radius:16px;background:#14151a;margin-top:25px;padding:30px}
-h3{font-size:32px}.badge{background:#123027;color:#65dfae;font-size:13px;border-radius:6px;padding:4px 10px}article .row{gap:14px;flex-wrap:wrap}article p{margin:12px 0;font-size:16px;max-width:680px}article .primary{min-width:205px}
-details{padding:18px 24px;margin-top:12px}summary{cursor:pointer;font-weight:bold}code{overflow-wrap:anywhere;color:#bfc1cd}li{margin:9px 0}#guide{padding-top:10px}footer{border-top:1px solid #25262a}small{font-size:14px}#archive .row{padding:16px 0;border-bottom:1px solid #34363b}
-@media(max-width:940px){.grid{grid-template-columns:1fr;text-align:center;padding-top:38px}.actions{justify-content:center}p{margin:16px auto 24px}.hero .wrap{max-width:570px}nav{height:auto;padding:20px 0;flex-direction:column;gap:15px}nav .row{gap:18px}nav a{font-size:13px}.device{padding:10px;border-radius:18px}article,details{padding:18px}.btn{padding:13px;font-size:14px}article p{margin:10px 0}.between{gap:14px}section{padding:32px 0}footer{font-size:12px}}
-#candidate .simulator{display:inline-block;margin-top:14px}#candidate{border-color:#6e572c}#candidate .badge{background:#382c12;color:#ffda8a}
-#candidate .btn{background:transparent;border-color:#696e7a}#candidate .btn:hover{background:#282c34;color:white}
-article .row>*{min-width:0}article small{overflow-wrap:anywhere}
-@media(max-width:450px){article .btn,#archive .btn{width:100%}article h3{font-size:26px}.control{gap:10px}}
-
-/* The display frame follows the physical screen on each device. */
-.porsche{--glow:#55401d;--trace:#d49743}
-.supra{--glow:#1c375d;--trace:#5686cb}
-:is(.porsche,.supra) .hero{
-  background:radial-gradient(ellipse 42% 76% at 75% 53%,var(--glow),transparent),linear-gradient(110deg,#090a0d,#15151a);
-  border-color:#282b32
-}
-:is(.porsche,.supra) #wave path{stroke:var(--trace)}
-:is(.porsche,.supra) .grid{padding:40px 0 30px}
-:is(.porsche,.supra) .grid>*{min-width:0}
-:is(.porsche,.supra) h1{font-size:clamp(42px,5.25vw,75px);letter-spacing:-.05em}
-:is(.porsche,.supra) .device{padding:12px}
-.porsche .device{
-  width:min(100%,386px);border-radius:50%;
-  background:linear-gradient(135deg,#56575a,#101115 34%,#252529 67%,#0a0a0c);
-  box-shadow:0 6px #050506,0 25px 48px #000b,inset 0 0 0 2px #090a0c,inset 0 0 0 3px #ffffff38
-}
+canvas{width:100%;height:auto;display:block;touch-action:none;border-radius:9px;cursor:grab;background:black}
+.porsche .device{width:min(100%,370px);padding:12px;border-radius:50%;background:linear-gradient(135deg,#56575a,#101115 34%,#252529 67%,#0a0a0c);box-shadow:0 6px #050506,0 25px 48px #000b,inset 0 0 0 2px #090a0c,inset 0 0 0 3px #ffffff38}
 .porsche canvas{border-radius:50%;outline:1px solid #6c6d72}
-.supra .device{width:min(100%,310px)}
-:is(.porsche,.supra) .control{gap:12px;margin:20px auto 0}
-:is(.porsche,.supra) .control span{min-width:192px;font-variant-numeric:tabular-nums}
-:is(.porsche,.supra) .control button{min-width:40px;height:40px}
-:is(.porsche,.supra) .control button:hover{border-color:currentColor}
-:is(.porsche,.supra) :focus-visible{outline:2px solid white;outline-offset:4px}
-:is(.porsche,.supra) .primary{background:#d71b29}
-:is(.porsche,.supra) .primary:hover{background:#ef2735}
-#latest .badge{color:#ffda8a;background:#382c12}
-#latest .row.between>div,#archive .row>div{flex:1 1 420px;min-width:0}
-#latest p{line-height:1.55}
-#latest code,#archive code{display:block;user-select:all;overflow-wrap:anywhere;margin-top:8px;font-size:14px}
-#filename{overflow-wrap:anywhere}
-:is(.porsche,.supra) #guide ol{max-width:870px;padding-left:22px}
-:is(.porsche,.supra) #guide li{padding-left:5px;margin:15px 0}
-:is(.porsche,.supra) #guide li::marker{font-weight:bold;color:#ff5359}
-:is(.porsche,.supra) #archive .row{border:0;padding:16px 0 6px;flex-wrap:wrap}
-@media(max-width:940px){
-  :is(.porsche,.supra) .grid{padding-top:30px}
-  :is(.porsche,.supra) .hero{background:radial-gradient(ellipse 70% 48% at 52% 68%,var(--glow),transparent),#0e1014}
-  :is(.porsche,.supra) h1{font-size:clamp(36px,10.7vw,58px);margin:14px auto}
-  :is(.porsche,.supra) .copy p{font-size:16px}
-  .porsche .device{width:min(96%,350px);padding:10px}
-  .supra .device{width:min(82%,264px);padding:10px}
+.supra .device{width:min(100%,264px);padding:12px}
+.control{display:flex;align-items:center;justify-content:center;gap:12px;margin:20px auto 0;font-size:14px}
+.control button{border:1px solid #ffffff38;border-radius:50%;width:44px;height:44px;flex-shrink:0;font:25px/1 Exo,Arial,sans-serif;background:#10111580;padding-bottom:3px}
+.control button:hover{border-color:currentColor}
+.control span{flex:0 1 190px;text-align:center;font-variant-numeric:tabular-nums}
+@media(max-width:820px){
+  .device{padding:10px;border-radius:18px;width:min(100%,460px)}
+  .porsche .device{width:min(92%,320px);padding:10px}
+  .supra .device{width:min(73%,232px);padding:10px}
 }
 @media(max-width:450px){
-  :is(.porsche,.supra) nav .row{gap:12px;font-size:12px}
-  :is(.porsche,.supra) nav .row a{font-size:12px}
-  :is(.porsche,.supra) .grid{padding:25px 0;gap:22px}
-  :is(.porsche,.supra) .grid p{font-size:16px;margin:10px 0 18px}
-  :is(.porsche,.supra) .actions{gap:8px}
-  :is(.porsche,.supra) .actions .btn{font-size:clamp(12px,3.55vw,14px);padding:13px 10px}
-  :is(.porsche,.supra) .control{gap:6px;margin-top:16px}
-  :is(.porsche,.supra) .control span{min-width:0;flex:0 1 190px;font-size:13px}
-  .supra .device{width:min(73%,242px)}
-  #latest details{padding:14px}
+  .control{gap:6px;margin-top:16px;font-size:13px}
 }
-
-/* KULT brand accents; functional status colors unchanged. */
-nav .brand-logo{height:auto;display:block}h1 span,.tag{color:#ffb800}.tag:before{background:repeating-linear-gradient(90deg,#ffb800 0 5px,transparent 5px 9px)}

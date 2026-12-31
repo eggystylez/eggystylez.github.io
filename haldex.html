@@ -7,6 +7,7 @@
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'none'; form-action 'none'; object-src 'none'; base-uri 'none'">
   
 <title>KULT Haldex · Симулятор и обновления</title>
+  <link rel="stylesheet" href="site.css">
   <link rel="stylesheet" href="haldex.css">
 <link rel="stylesheet" href="views.css">
 <script defer src="views.js"></script>
@@ -14,54 +15,33 @@
   <script defer src="haldex.js"></script>
 </head>
 <body>
-<header>
-  <nav class="wrap">
-    <a href="index.html" aria-label="KULT Dash — выбор устройства">
-      <svg xmlns="http://www.w3.org/2000/svg" class="brand-logo" viewBox="96 276 2962 428" role="img" aria-labelledby="name">
-  <title id="name">KULT Haldex Horizontal</title>
-  <g id="KULT" fill="#FFFFFF">
-    <path id="KULT-K" d="M231 301 H361 L322 436 L439 301 H577 L420 482 L500 669 H351 L296 523 L254 669 H124 Z"/>
-    <path id="KULT-U" d="M587 301 H717 L656 511 C645 549 656 563 681 563 C706 563 718 546 728 511 L789 301 H916 L854 514 C824 617 757 679 648 679 C548 679 497 613 527 507 Z"/>
-    <path id="KULT-L" d="M937 301 H1067 L993 556 H1125 L1092 669 H830 Z"/>
-    <path id="KULT-T" d="M1133 301 H1433 L1403 404 H1318 L1241 669 H1111 L1188 404 H1103 Z"/>
-  </g>
-  <g id="HALDEX" fill="#FFB800" fill-rule="evenodd">
-    <path id="HALDEX-H" d="M1441.333333333 423.666666667 H1528 L1504 506.333333333 H1578 L1602 423.666666667 H1688.666666667 L1617.333333333 669 H1530.666666667 L1561.333333333 564.333333333 H1487.333333333 L1456.666666667 669 H1370 Z"/>
-    <path id="HALDEX-A" d="M1629.333333333 669 L1808.666666667 423.666666667 H1907.333333333 L1942 669 H1856.666666667 L1852 620.333333333 H1748.666666667 L1714.666666667 669 Z M1783.333333333 564.333333333 H1847.333333333 L1838 478.333333333 Z"/>
-    <path id="HALDEX-L" d="M2026 423.666666667 H2112.666666667 L2063.333333333 593.666666667 H2151.333333333 L2129.333333333 669 H1954.666666667 Z"/>
-    <path id="HALDEX-D" d="M2213.333333333 423.666666667 H2400.666666667 C2452.666666667 423.666666667 2476 456.333333333 2459.333333333 514.333333333 L2436.666666667 592.333333333 C2422 643 2382.666666667 669 2330 669 H2142 Z M2282.666666667 473.666666667 L2240.666666667 618.333333333 H2316.666666667 Q2342.666666667 618.333333333 2352 589 L2376.666666667 505 Q2386.666666667 473.666666667 2350 473.666666667 Z"/>
-    <path id="HALDEX-E" d="M2500.666666667 423.666666667 H2718 L2701.333333333 480.333333333 H2568.666666667 L2558 517.666666667 H2676.666666667 L2662 569 H2543.333333333 L2531.333333333 610.333333333 H2664 L2646.666666667 669 H2429.333333333 Z"/>
-    <path id="HALDEX-X" d="M2744.666666667 423.666666667 H2838 L2866.666666667 493 L2932.666666667 423.666666667 H3030 L2906.666666667 545.666666667 L2953.333333333 669 H2858.666666667 L2828.666666667 593.666666667 L2758.666666667 669 H2660 L2789.333333333 537.666666667 Z"/>
-  </g>
-</svg>
-    </a>
-    <a href="index.html">← Все устройства</a>
-    <a href="#updates">Обновления</a>
-    <a href="#guide">Инструкция</a>
+<header class="site-header">
+  <nav class="wrap" aria-label="Продукты KULT">
+    <a class="brand" href="index.html" aria-label="KULT Engineering — все устройства"><img class="brand-logo" src="engineering.svg" width="136" height="58" alt="KULT Engineering"></a>
+    <a href="dash.html">Dash</a>
+    <a href="haldex.html" aria-current="true">Haldex</a>
+    <a href="exhaust.html">Exhaust</a>
   </nav>
 </header>
 <main>
-  <section class="hero">
+  <nav class="wrap crumbs" aria-label="Навигация"><a href="index.html">Устройства</a><span aria-current="page">KULT Haldex</span></nav>
+  <section class="hero" aria-labelledby="product">
     <div class="wrap intro">
       <div class="copy">
         <div class="tag">MQB · Gen 5</div>
-        <h1>KULT <span>HALDEX</span></h1>
+        <h1 id="product">KULT <span>Haldex</span></h1>
         <p>Контроллер полного привода. Переключайте профили и редактируйте карты в симуляторе без подключения к автомобилю.</p>
         <div class="actions">
           <a class="btn primary" id="sim" href="KULT-Haldex-0.3.0-rc6-Golf-1.0.0-rc2-SIM.html">
-            <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 3 17 10 5 17Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
-            Симулятор Haldex
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 4v16l13-8Z" stroke-linejoin="round"/></svg>Симулятор
           </a>
-          <a class="btn" href="#updates">Центр обновлений ↓</a>
+          <a class="btn" href="#updates">Обновления<svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" fill="none" aria-hidden="true"><path d="M12 3v17m-7-7 7 7 7-7" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
         </div>
         <a id="bench" href="UR_Dash_MQB_Golf_7_1.0.0-rc2_SIM.html">Стенд с KULT Dash Golf 7 · 1.0.0-rc2 →</a>
       </div>
-      <figure>
-        <button type="button" class="view-case" data-view="haldex" aria-haspopup="dialog">
-          <img src="haldex-view.webp" width="960" height="560" alt="Корпус KULT Haldex V6">
-          <span>3D-обзор корпуса V6</span>
-        </button>
-      </figure>
+      <div class="turntable" data-turntable="haldex">
+        <img src="haldex-view.webp" width="960" height="560" alt="Корпус KULT Haldex V6">
+      </div>
     </div>
   </section>
   <div class="wrap">
@@ -103,6 +83,6 @@
     </section>
   </div>
 </main>
-<footer><div class="wrap"><a href="index.html">← Все устройства</a><span>KULT HALDEX · GEN 5</span></div></footer>
+<footer class="site-footer"><div class="wrap"><a href="index.html">← Все устройства</a><span>KULT Engineering</span></div></footer>
 </body>
 </html>
