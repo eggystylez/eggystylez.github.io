@@ -96,3 +96,6 @@ footer{border-top:1px solid #25262a}
   .check .actions{gap:18px}
   .version time{flex-basis:100%}
 }
+
+/* KULT brand accents; functional status colors unchanged. */
+nav .brand-logo{height:auto;display:block}h1 span,.tag{color:#ffb800}.tag:before{background:repeating-linear-gradient(90deg,#ffb800 0 5px,transparent 5px 9px)}

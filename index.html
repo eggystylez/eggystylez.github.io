@@ -1,48 +1,85 @@
-<!doctype html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<!doctype html>
+<html lang="ru" class="catalog">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KULT Engineering — Дисплеи и контроллеры</title>
+<meta name="description" content="Рассмотрите устройства KULT Engineering в 3D, запустите симулятор и узнайте, что изменилось в прошивках.">
+<link rel="stylesheet" href="views.css">
 <meta http-equiv="Content-Security-Policy" content="connect-src 'none'; form-action 'none'; base-uri 'none'; object-src 'none'">
-<title>UR Dash — Выбор устройства</title>
-<style>
-@font-face{font-family:Exo;src:url(exo.woff2)}
-*{box-sizing:border-box}body{margin:0;color:#fafafa;background:#090a0d;font:16px/1.5 Exo,Arial,sans-serif}
-header{border-bottom:1px solid #26272a}nav,main,footer{width:min(1190px,91%);margin:auto}
-nav,footer,.action,.meta{display:flex;align-items:center;justify-content:space-between}
-nav{height:82px}svg{width:172px}a{color:inherit;text-decoration:none}nav a:hover{color:#ff454e}
-main{padding:clamp(44px,7vh,90px) 0}
-h1{font-size:clamp(33px,4.4vw,66px);letter-spacing:-.05em;line-height:1.15;margin:14px 0 38px}
-.tag{font:bold 12px monospace;letter-spacing:2px;color:#ff4249}
-.tag:before{content:"";display:inline-block;width:27px;height:11px;margin-right:12px;background:repeating-linear-gradient(90deg,#ff313b 0 5px,transparent 5px 9px);transform:skew(-24deg)}
-.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
-.card{border:1px solid #303139;border-radius:20px;background:#141519;overflow:hidden;transition:.2s}
-.card:hover,.card:focus-visible{transform:translateY(-4px);border-color:#ef3540}
-.pic{display:flex;align-items:center;justify-content:center;height:clamp(254px,23vw,318px);background:radial-gradient(ellipse at 50% 64%,var(--glow),transparent 72%),repeating-linear-gradient(-55deg,#ffffff05 0 1px,transparent 1px 14px),#101115}
-img{max-width:83%;max-height:80%;border:9px solid #191a1e;outline:1px solid #55565b;border-radius:16px;box-shadow:0 5px #060608,0 14px 28px #000b}
-.round{border-radius:50%}.info{padding:20px}.meta,footer,nav a{font-size:14px;color:#aaaeb9}.meta b{color:#eee;letter-spacing:1px}
-.case{width:98%;max-width:none;max-height:none;box-shadow:none;outline:0;border:0;filter:drop-shadow(0 13px 10px #0009)}
-h2{font-size:clamp(21px,1.9vw,26px);letter-spacing:-.035em;margin:7px 0 20px}
-.action{border-top:1px solid #313137;padding-top:17px;font-size:15px}.action b{font:24px Arial;color:#ff434d}
-footer{border-top:1px solid #26272a;padding:24px 0}
-@media(min-width:1140px){.pic{height:clamp(228px,19.5vw,268px)}}
-@media(max-width:1139px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}main{max-width:820px}.case{max-width:354px}h2{font-size:24px}}
-@media(max-width:636px){.grid{grid-template-columns:1fr}main{max-width:460px}nav svg{width:min(33%,132px)}nav a{font-size:12px}.pic{height:clamp(210px,62vw,280px)}footer{font-size:12px}}
-@media(prefers-reduced-motion:reduce){.card{transition:none}.card:hover,.card:focus-visible{transform:none}}
-</style><header><nav><svg viewBox="0 0 2480 311" role="img" aria-label="UR Dash">
-<defs><image id="art" href="logo.png" width="1598" height="311"/></defs>
-<svg width="763" height="311" viewBox="0 0 763 311" overflow="hidden"><use href="#art"/></svg>
-<svg x="840" width="1640" height="311" viewBox="835 83 763 145" overflow="hidden"><use href="#art"/></svg></svg><a href="golf.html#candidate">Golf 7 · Тестовая 0.9.0-rc19 ↗</a></nav></header>
-<main><div class="tag">UR DASH</div><h1>Выберите устройство</h1><div class="grid">
-<a class="card" href="golf.html">
-<div class="pic" style="--glow:#731524"><img class="" src="golf.png" alt="Экран Volkswagen Golf 7"></div>
-<div class="info"><div class="meta"><b>MQB</b><span id="golf-version">v0.8.12</span></div><h2>Volkswagen Golf 7</h2>
-<div class="action">Обновления и симулятор<b>→</b></div></div></a>
-<a class="card" href="porsche.html">
-<div class="pic" style="--glow:#635031"><img class="round" src="porsche.png" alt="Экран Porsche 992"></div>
-<div class="info"><div class="meta"><b>MG1</b><span id="porsche-version">v0.7.5</span></div><h2>Porsche 992</h2>
-<div class="action">Обновления и симулятор<b>→</b></div></div></a>
-<a class="card" href="supra.html">
-<div class="pic" style="--glow:#243f73"><img class="" src="supra.png" alt="Экран Toyota Supra"></div>
-<div class="info"><div class="meta"><b>A90</b><span id="supra-version">v0.7.20</span></div><h2>Toyota Supra</h2>
-<div class="action">Обновления и симулятор<b>→</b></div></div></a>
-<a class="card" href="haldex.html">
-<div class="pic" style="--glow:#14545a"><img class="case" src="haldex.png" alt="Модель корпуса контроллера UR Haldex V4"></div>
-<div class="info"><div class="meta"><b>MQB · GEN 5</b><span id="hx-version">Демо · v0.3.0-rc6</span></div><h2>UR Haldex</h2>
-<div class="action">Обновления и симулятор<b>→</b></div></div></a></div></main><footer><b>UR DASH</b><a href="THIRD-PARTY-NOTICES.txt">Лицензии компонентов</a></footer></html>
+<script defer src="views.js"></script>
+</head>
+<body>
+<header><nav><svg xmlns="http://www.w3.org/2000/svg" class="brand-logo" viewBox="96 279 1360 530" role="img" aria-labelledby="name">
+  <title id="name">KULT Engineering</title>
+  <g id="KULT" fill="#FFFFFF">
+    <path id="KULT-K" d="M231 301 H361 L322 436 L439 301 H577 L420 482 L500 669 H351 L296 523 L254 669 H124 Z"/>
+    <path id="KULT-U" d="M587 301 H717 L656 511 C645 549 656 563 681 563 C706 563 718 546 728 511 L789 301 H916 L854 514 C824 617 757 679 648 679 C548 679 497 613 527 507 Z"/>
+    <path id="KULT-L" d="M937 301 H1067 L993 556 H1125 L1092 669 H830 Z"/>
+    <path id="KULT-T" d="M1133 301 H1433 L1403 404 H1318 L1241 669 H1111 L1188 404 H1103 Z"/>
+  </g>
+  <g id="ENGINEERING" fill="#FFB800" fill-rule="evenodd">
+    <path id="ENGINEERING-1-E" transform="translate(118 715)" d="M20 0 H83 L79 15 H35 L31 27 H71 L67 42 H27 L23 55 H68 L64 70 H0 Z"/>
+    <path id="ENGINEERING-2-N" transform="translate(233 715)" d="M20 0 H39 L67 43 L79 0 H98 L78 70 H60 L31 26 L19 70 H0 Z"/>
+    <path id="ENGINEERING-3-G" transform="translate(370 715)" d="M88 10 L76 24 C70 18 62 15 52 15 C35 15 21 27 21 43 C21 52 28 57 41 57 C47 57 53 56 58 54 L61 44 H42 L46 30 H83 L74 62 C64 68 51 72 39 72 C14 72 0 62 0 44 C0 17 24 -2 53 -2 C69 -2 80 2 88 10 Z"/>
+    <path id="ENGINEERING-4-I" transform="translate(494 715)" d="M20 0 H40 L20 70 H0 Z"/>
+    <path id="ENGINEERING-5-N" transform="translate(567 715)" d="M20 0 H39 L67 43 L79 0 H98 L78 70 H60 L31 26 L19 70 H0 Z"/>
+    <path id="ENGINEERING-6-E" transform="translate(698 715)" d="M20 0 H83 L79 15 H35 L31 27 H71 L67 42 H27 L23 55 H68 L64 70 H0 Z"/>
+    <path id="ENGINEERING-7-E" transform="translate(813 715)" d="M20 0 H83 L79 15 H35 L31 27 H71 L67 42 H27 L23 55 H68 L64 70 H0 Z"/>
+    <path id="ENGINEERING-8-R" transform="translate(927 715)" d="M20 0 H61 C78 0 88 7 87 20 C86 32 77 40 63 44 L77 70 H55 L43 47 H26 L19 70 H0 Z M35 15 L30 32 H53 C62 32 67 28 67 22 C67 17 63 15 56 15 Z"/>
+    <path id="ENGINEERING-9-I" transform="translate(1050 715)" d="M20 0 H40 L20 70 H0 Z"/>
+    <path id="ENGINEERING-10-N" transform="translate(1125 715)" d="M20 0 H39 L67 43 L79 0 H98 L78 70 H60 L31 26 L19 70 H0 Z"/>
+    <path id="ENGINEERING-11-G" transform="translate(1263 715)" d="M88 10 L76 24 C70 18 62 15 52 15 C35 15 21 27 21 43 C21 52 28 57 41 57 C47 57 53 56 58 54 L61 44 H42 L46 30 H83 L74 62 C64 68 51 72 39 72 C14 72 0 62 0 44 C0 17 24 -2 53 -2 C69 -2 80 2 88 10 Z"/>
+  </g>
+</svg><a href="golf.html#candidate">Golf 7 · Тестовая 1.0.0-rc2 ↗</a></nav></header>
+<main>
+  <div class="studio">
+    <div class="showroom">
+      <div class="description" aria-live="polite">
+        <div id="family">KULT Dash <span>MQB</span></div>
+        <h1 id="product">Volkswagen<br><span>Golf 7</span></h1>
+        <p id="caption">Дисплей в центральном дефлекторе. Слева — приборы, справа — регулируемый поток воздуха.</p>
+      </div>
+      <div id="showcase" class="turntable"><img src="golf-view.webp" alt="Дисплей KULT Dash в центральном дефлекторе Golf 7" width="960" height="560"></div>
+      <div class="links">
+        <a class="open-device" href="golf.html">Открыть устройство <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a>
+        <a class="update-device" href="golf.html#updates">Обновления</a>
+      </div>
+    </div>
+  </div>
+  <section id="devices" aria-labelledby="heading">
+    <h2 id="heading">Выберите устройство</h2>
+    <div class="models">
+      <div class="choice">
+        <button type="button" class="pick" data-product="golf" aria-label="Рассмотреть в 3D — Volkswagen Golf 7" aria-pressed="true" aria-controls="showcase">
+          <img src="golf-view.webp" width="960" height="560" alt="">
+          <span>Volkswagen Golf 7</span>
+        </button>
+        <a class="card" href="golf.html" aria-label="Страница устройства — Volkswagen Golf 7"><b>MQB</b><span id="golf-version">v0.8.12</span><span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="choice">
+        <button type="button" class="pick" data-product="porsche" aria-label="Рассмотреть в 3D — Porsche 992" aria-pressed="false" aria-controls="showcase">
+          <img src="porsche-view.webp" width="960" height="560" alt="">
+          <span>Porsche 992</span>
+        </button>
+        <a class="card" href="porsche.html" aria-label="Страница устройства — Porsche 992"><b>MG1</b><span id="porsche-version">v0.7.5</span><span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="choice">
+        <button type="button" class="pick" data-product="supra" aria-label="Рассмотреть в 3D — Toyota Supra" aria-pressed="false" aria-controls="showcase">
+          <img src="supra-view.webp" width="960" height="560" alt="">
+          <span>Toyota Supra</span>
+        </button>
+        <a class="card" href="supra.html" aria-label="Страница устройства — Toyota Supra"><b>A90</b><span id="supra-version">v0.7.20</span><span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="choice">
+        <button type="button" class="pick" data-product="haldex" aria-label="Рассмотреть в 3D — KULT Haldex" aria-pressed="false" aria-controls="showcase">
+          <img src="haldex-view.webp" width="960" height="560" alt="">
+          <span>KULT Haldex</span>
+        </button>
+        <a class="card" href="haldex.html" aria-label="Страница устройства — KULT Haldex"><b>Gen 5</b><span id="hx-version">Демо · v0.3.0-rc6</span><span aria-hidden="true">↗</span></a>
+      </div>
+    </div>
+  </section>
+</main>
+<footer><b>KULT Engineering</b><span><a href="THIRD-PARTY-NOTICES.txt">Лицензии компонентов</a></span></footer>
+</body></html>

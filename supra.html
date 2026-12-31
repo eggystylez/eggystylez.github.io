@@ -4,16 +4,29 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta http-equiv="Content-Security-Policy" content="connect-src 'none'; form-action 'none'; base-uri 'none'; object-src 'none'">
-<title>UR Dash A90 · Toyota GR Supra</title>
+<title>KULT Dash A90 · Toyota GR Supra</title>
   <link rel="stylesheet" href="display.css">
+<link rel="stylesheet" href="views.css">
+<script defer src="views.js"></script>
   <script defer src="supra-data.js"></script>
   <script defer src="app.js"></script>
 </head>
 <body>
-<header><nav class="wrap"><a href="index.html" aria-label="Все устройства"><svg viewBox="0 0 2480 311" role="img" aria-label="UR Dash">
-<defs><image id="art" href="logo.png" width="1598" height="311"/></defs>
-<svg width="763" height="311" viewBox="0 0 763 311" overflow="hidden"><use href="#art"/></svg>
-<svg x="840" width="1640" height="311" viewBox="835 83 763 145" overflow="hidden"><use href="#art"/></svg></svg></a>
+<header><nav class="wrap"><a href="index.html" aria-label="Все устройства"><svg xmlns="http://www.w3.org/2000/svg" class="brand-logo" viewBox="96 276 2449 428" role="img" aria-labelledby="name">
+  <title id="name">KULT Dash Horizontal</title>
+  <g id="KULT" fill="#FFFFFF">
+    <path id="KULT-K" d="M231 301 H361 L322 436 L439 301 H577 L420 482 L500 669 H351 L296 523 L254 669 H124 Z"/>
+    <path id="KULT-U" d="M587 301 H717 L656 511 C645 549 656 563 681 563 C706 563 718 546 728 511 L789 301 H916 L854 514 C824 617 757 679 648 679 C548 679 497 613 527 507 Z"/>
+    <path id="KULT-L" d="M937 301 H1067 L993 556 H1125 L1092 669 H830 Z"/>
+    <path id="KULT-T" d="M1133 301 H1433 L1403 404 H1318 L1241 669 H1111 L1188 404 H1103 Z"/>
+  </g>
+  <g id="DASH" fill="#FFB800" fill-rule="evenodd">
+    <path id="DASH-D" d="M1441.333333333 423.666666667 H1628.666666667 C1680.666666667 423.666666667 1704 456.333333333 1687.333333333 514.333333333 L1664.666666667 592.333333333 C1650 643 1610.666666667 669 1558 669 H1370 Z M1510.666666667 473.666666667 L1468.666666667 618.333333333 H1544.666666667 Q1570.666666667 618.333333333 1580 589 L1604.666666667 505 Q1614.666666667 473.666666667 1578 473.666666667 Z"/>
+    <path id="DASH-A" d="M1627.333333333 669 L1806.666666667 423.666666667 H1905.333333333 L1940 669 H1854.666666667 L1850 620.333333333 H1746.666666667 L1712.666666667 669 Z M1781.333333333 564.333333333 H1845.333333333 L1836 478.333333333 Z"/>
+    <path id="DASH-S" d="M2248.666666667 423.666666667 L2221.333333333 476.333333333 H2068.666666667 Q2056 476.333333333 2051.333333333 490.333333333 L2050 494.333333333 Q2046 507.666666667 2062.666666667 507.666666667 H2155.333333333 C2198.666666667 507.666666667 2219.333333333 533.666666667 2206 579.666666667 L2198 605.666666667 Q2179.333333333 669 2133.333333333 669 H1950 L1956 595.666666667 H2119.333333333 Q2133.333333333 595.666666667 2136.666666667 581 L2137.333333333 578.333333333 Q2141.333333333 563.666666667 2124 563.666666667 H2029.333333333 C1984.666666667 563.666666667 1964 536.333333333 1978 489 L1982 476.333333333 Q1997.333333333 423.666666667 2048 423.666666667 Z"/>
+    <path id="DASH-H" d="M2269.333333333 423.666666667 H2356 L2332 506.333333333 H2406 L2430 423.666666667 H2516.666666667 L2445.333333333 669 H2358.666666667 L2389.333333333 564.333333333 H2315.333333333 L2284.666666667 669 H2198 Z"/>
+  </g>
+</svg></a>
 <div class="row"><a href="index.html">← Устройства</a><a class="sim" target="_blank" rel="noopener" rel="noopener">Симулятор ↗</a><a href="#guide">Инструкция</a></div></nav></header>
 
 <main>
@@ -22,16 +35,17 @@
     <div class="wrap grid">
       <div>
         <div class="tag">Toyota GR Supra</div>
-        <h1>UR DASH <span>A90</span></h1>
+        <h1>KULT DASH <span>A90</span></h1>
         <p>Листайте экраны с демоданными. Посмотрите откаты по цилиндрам, параметры коробки и шасси или попробуйте замер разгона.</p>
         <div class="actions">
           <a class="btn primary" href="#updates">Центр обновлений ↓</a>
           <a class="btn sim" target="_blank" rel="noopener">▷ &nbsp; Симулятор</a>
         </div>
+<button type="button" class="open-view" data-view="supra" aria-haspopup="dialog">Рассмотреть в 3D</button>
       </div>
       <div class="preview">
         <div class="device">
-          <canvas width="320" height="480" aria-label="UR Dash A90 · Демо дисплея"></canvas>
+          <canvas width="320" height="480" aria-label="KULT Dash A90 · Демо дисплея"></canvas>
         </div>
         <div class="control">
           <button aria-label="Предыдущий экран">‹</button>
@@ -46,7 +60,7 @@
 <section class="wrap" id="guide"><h2>Как обновить дисплей</h2>
 
     <ol>
-      <li>Подготовьте файл OTA для UR Dash A90 на WT32-SC01 Plus с памятью 16 МБ. Для Wi-Fi используйте только файл A90 с окончанием -ota.bin. Образ Full предназначен для установки по USB.</li>
+      <li>Подготовьте файл OTA для KULT Dash A90 на WT32-SC01 Plus с памятью 16 МБ. Для Wi-Fi используйте только файл A90 с окончанием -ota.bin. Образ Full предназначен для установки по USB.</li>
       <li>На стоянке обеспечьте стабильное питание. В «Настройках» нажмите «Включить Wi-Fi». Подключите телефон к сети дисплея UR-Dash-A90. Сверьте название и пароль с теми, что показывает прибор.</li>
       <li>Откройте в браузере телефона <b>192.168.4.1</b>. На вкладке «Прошивка» выберите файл OTA для своей модели и нажмите «Записать прошивку».</li>
       <li>Подтвердите обновление, если появится запрос. Дождитесь перезапуска, сохраняя питание, и проверьте версию на дисплее.</li>
@@ -54,5 +68,5 @@
     <a class="link sim" target="_blank" rel="noopener">Попробовать веб-панель в симуляторе ↗</a>
   </section>
 </main>
-<footer><div class="wrap"><b>UR DASH &nbsp; / &nbsp; A90</b><a href="index.html">← Все устройства</a></div></footer>
+<footer><div class="wrap"><b>KULT DASH &nbsp; / &nbsp; A90</b><a href="index.html">← Все устройства</a></div></footer>
 </body></html>

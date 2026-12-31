@@ -77,3 +77,6 @@ article .row>*{min-width:0}article small{overflow-wrap:anywhere}
   .supra .device{width:min(73%,242px)}
   #latest details{padding:14px}
 }
+
+/* KULT brand accents; functional status colors unchanged. */
+nav .brand-logo{height:auto;display:block}h1 span,.tag{color:#ffb800}.tag:before{background:repeating-linear-gradient(90deg,#ffb800 0 5px,transparent 5px 9px)}
