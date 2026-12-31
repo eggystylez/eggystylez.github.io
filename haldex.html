@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'none'; form-action 'none'; object-src 'none'; base-uri 'none'">
+  
+<title>UR Haldex · Симулятор и обновления</title>
+  <link rel="stylesheet" href="haldex.css">
+  
+  <script defer src="haldex.js"></script>
+</head>
+<body>
+<header>
+  <nav class="wrap">
+    <a href="index.html" aria-label="UR Dash — выбор устройства">
+      <svg viewBox="0 0 2480 311" aria-hidden="true">
+        <defs><image id="art" href="logo.png" width="1598" height="311"/></defs>
+        <svg width="763" height="311" viewBox="0 0 763 311" overflow="hidden"><use href="#art"/></svg>
+        <svg x="840" width="1640" height="311" viewBox="835 83 763 145" overflow="hidden"><use href="#art"/></svg>
+      </svg>
+    </a>
+    <a href="index.html">← Все устройства</a>
+    <a href="#updates">Обновления</a>
+    <a href="#guide">Инструкция</a>
+  </nav>
+</header>
+<main>
+  <section class="hero">
+    <div class="wrap intro">
+      <div class="copy">
+        <div class="tag">MQB · Gen 5</div>
+        <h1>UR <span>HALDEX</span></h1>
+        <p>Контроллер полного привода. Переключайте профили и редактируйте карты в симуляторе без подключения к автомобилю.</p>
+        <div class="actions">
+          <a class="btn primary" id="sim" href="UR-Haldex-0.3.0-rc6-SIM.html">
+            <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 3 17 10 5 17Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+            Симулятор Haldex
+          </a>
+          <a class="btn" href="#updates">Центр обновлений ↓</a>
+        </div>
+        <a id="bench" href="UR_Dash_MQB_Golf_7_0.9.0-rc19_SIM.html">Стенд с UR Dash Golf 7 · 0.9.0-rc19 →</a>
+      </div>
+      <figure>
+        <img src="haldex.png" alt="Модель контроллера UR Haldex в корпусе V4" width="1260" height="860">
+        <figcaption>Корпус V4 · 3D-модель</figcaption>
+      </figure>
+    </div>
+  </section>
+  <div class="wrap">
+    <section id="updates">
+      <div class="heading"><h2>Центр обновлений</h2><a href="#guide">Как установить OTA ↓</a></div>
+      <noscript>Для проверки файла и запуска симулятора нужен JavaScript.</noscript>
+      <div id="catalogue">
+        <article>
+          <div class="release">
+            <div class="version"><h3 id="version">v0.3.0-rc6</h3><span id="channel">Версия симулятора</span><time id="date">28.12.2026</time></div>
+            <p id="change">Демо показывает работу контроллера в паре с дисплеем Golf. Версия на устройстве может отличаться.</p>
+            <div class="spec">LILYGO T-2CAN S3 · 16 МБ · Протокол v2</div>
+          </div>
+          <div class="check">
+            <h3>Контрольная сумма OTA</h3>
+            <p>Прошивки на сайте не размещены. Выберите свой файл, чтобы вычислить SHA-256 в браузере. Файл останется на вашем устройстве.</p>
+            <div class="actions">
+              <label class="btn" for="ota"><input type="file" id="ota" accept=".bin">Вычислить SHA-256</label>
+              
+            </div>
+            <output id="result" for="ota" aria-live="polite"></output>
+          </div>
+        </article>
+        <details id="history">
+          <summary>Ранее · <span id="previous">v0.3.0-rc4 · 27.12.2026</span></summary>
+          <p id="changes-before">Каждый контроллер получил своё имя сети. Веб-панель показывает, соответствует ли привязка плате.</p>
+          
+        </details>
+      </div>
+    </section>
+    <section id="guide">
+      <h2>Как обновить контроллер</h2>
+      <ol>
+        <li>Используйте комплект UR Haldex для своей платы и следуйте инструкции к нему. Сверьте SHA-256 файла с контрольной суммой из комплекта. Не передавайте файл другим владельцам.</li>
+        <li>На стоянке обеспечьте стабильное питание. Подключитесь к сети своего контроллера и откройте <b>192.168.50.1</b> в браузере.</li>
+        <li>В панели Haldex откройте «Прошивка», выберите OTA и нажмите «Обновить с устройства». Выберите файл приложения для своей платы. Образы LittleFS, USB и прошивка Golf не подходят.</li>
+        <li>Дождитесь перезапуска, сохраняя питание. Подключитесь снова и проверьте версию в панели контроллера.</li>
+      </ol>
+    </section>
+  </div>
+</main>
+<footer><div class="wrap"><a href="index.html">← Все устройства</a><span>UR HALDEX · GEN 5</span></div></footer>
+</body>
+</html>

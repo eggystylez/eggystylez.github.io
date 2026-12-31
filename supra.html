@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="ru" class="supra">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="connect-src 'none'; form-action 'none'; base-uri 'none'; object-src 'none'">
+<title>UR Dash A90 · Toyota GR Supra</title>
+  <link rel="stylesheet" href="display.css">
+  <script defer src="supra-data.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+<header><nav class="wrap"><a href="index.html" aria-label="Все устройства"><svg viewBox="0 0 2480 311" role="img" aria-label="UR Dash">
+<defs><image id="art" href="logo.png" width="1598" height="311"/></defs>
+<svg width="763" height="311" viewBox="0 0 763 311" overflow="hidden"><use href="#art"/></svg>
+<svg x="840" width="1640" height="311" viewBox="835 83 763 145" overflow="hidden"><use href="#art"/></svg></svg></a>
+<div class="row"><a href="index.html">← Устройства</a><a class="sim" target="_blank" rel="noopener" rel="noopener">Симулятор ↗</a><a href="#guide">Инструкция</a></div></nav></header>
+
+<main>
+  <div class="hero">
+    <svg id="wave" viewBox="0 0 1500 520" preserveAspectRatio="none" aria-hidden="true"></svg>
+    <div class="wrap grid">
+      <div>
+        <div class="tag">Toyota GR Supra</div>
+        <h1>UR DASH <span>A90</span></h1>
+        <p>Листайте экраны с демоданными. Посмотрите откаты по цилиндрам, параметры коробки и шасси или попробуйте замер разгона.</p>
+        <div class="actions">
+          <a class="btn primary" href="#updates">Центр обновлений ↓</a>
+          <a class="btn sim" target="_blank" rel="noopener">▷ &nbsp; Симулятор</a>
+        </div>
+      </div>
+      <div class="preview">
+        <div class="device">
+          <canvas width="320" height="480" aria-label="UR Dash A90 · Демо дисплея"></canvas>
+        </div>
+        <div class="control">
+          <button aria-label="Предыдущий экран">‹</button>
+          <span aria-live="polite"></span>
+          <button aria-label="Следующий экран">›</button>
+        </div>
+      </div>
+    </div>
+  </div>
+<section id="updates" class="wrap"><div class="row between"><h2>Центр обновлений</h2><a class="link" href="#guide">Как установить OTA ↓</a></div>
+<p class="availability">Здесь можно посмотреть изменения и попробовать симулятор. Файлы прошивок на сайте не размещены.</p><article id="latest"><div class="row"><h3>v0.7.20</h3><span class="badge">Проверено в симуляторе</span><small>22.12.2026</small></div><p>Обновлены все девять экранов. Крупнее цифры скорости, тоньше шкалы. На странице цилиндров выделяется наибольший откат при достижении порога. Настройки 0.7.19 сохранены.</p><small>Toyota Supra A90 · WT32-SC01 Plus · 16 МБ · Проверка на автомобиле не подтверждена</small></article><details id="archive"><summary>Предыдущие версии</summary><div class="row"><div><b>v0.7.19</b> · 21.11.2026<br>Новая заставка UR Dash с оранжевой подсветкой. Касание пропускает анимацию.</div></div></details></section>
+<section class="wrap" id="guide"><h2>Как обновить дисплей</h2>
+
+    <ol>
+      <li>Подготовьте файл OTA для UR Dash A90 на WT32-SC01 Plus с памятью 16 МБ. Для Wi-Fi используйте только файл A90 с окончанием -ota.bin. Образ Full предназначен для установки по USB.</li>
+      <li>На стоянке обеспечьте стабильное питание. В «Настройках» нажмите «Включить Wi-Fi». Подключите телефон к сети дисплея UR-Dash-A90. Сверьте название и пароль с теми, что показывает прибор.</li>
+      <li>Откройте в браузере телефона <b>192.168.4.1</b>. На вкладке «Прошивка» выберите файл OTA для своей модели и нажмите «Записать прошивку».</li>
+      <li>Подтвердите обновление, если появится запрос. Дождитесь перезапуска, сохраняя питание, и проверьте версию на дисплее.</li>
+    </ol>
+    <a class="link sim" target="_blank" rel="noopener">Попробовать веб-панель в симуляторе ↗</a>
+  </section>
+</main>
+<footer><div class="wrap"><b>UR DASH &nbsp; / &nbsp; A90</b><a href="index.html">← Все устройства</a></div></footer>
+</body></html>

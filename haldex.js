@@ -1,0 +1,35 @@
+'use strict'
+const get = id => document.getElementById(id)
+const input = get('ota')
+const result = get('result')
+function report(state, text) {
+  result.dataset.state = state
+  result.textContent = text
+}
+
+input.addEventListener('change', async () => {
+  const file = input.files[0]
+  if (!file) return report('empty','')
+  if (!/^UR-Haldex-.*-OTA\.bin$/i.test(file.name)) {
+    return report('wrong','Выберите файл UR-Haldex-…-OTA.bin. Прошивка дисплея и образы USB или LittleFS не подходят.')
+  }
+  if (file.size<100000 || file.size>0x3c0000) {
+    return report('wrong','Размер не подходит для OTA контроллера. Проверьте комплект и скачайте файл заново.')
+  }
+  if (!globalThis.crypto?.subtle) {
+    return report('error','Браузер не поддерживает проверку SHA-256 в этом режиме. Откройте страницу локально или через HTTPS.')
+  }
+  report('busy','Вычисляем SHA-256…')
+  try {
+    const bytes = await file.arrayBuffer()
+    const hash = new Uint8Array(await crypto.subtle.digest('SHA-256',bytes))
+    if (input.files[0]!==file) return
+    const hex = Array.from(hash,b=>b.toString(16).padStart(2,'0')).join('')
+    report('computed','Сравните SHA-256 с суммой вашего комплекта. Совместимость с платой здесь не проверяется.')
+    const value = document.createElement('code')
+    value.textContent = hex
+    result.append(value)
+  } catch {
+    if (input.files[0]===file) report('error','Не удалось прочитать файл. Выберите его повторно.')
+  }
+})

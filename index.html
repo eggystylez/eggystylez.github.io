@@ -1,0 +1,48 @@
+<!doctype html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="connect-src 'none'; form-action 'none'; base-uri 'none'; object-src 'none'">
+<title>UR Dash — Выбор устройства</title>
+<style>
+@font-face{font-family:Exo;src:url(exo.woff2)}
+*{box-sizing:border-box}body{margin:0;color:#fafafa;background:#090a0d;font:16px/1.5 Exo,Arial,sans-serif}
+header{border-bottom:1px solid #26272a}nav,main,footer{width:min(1190px,91%);margin:auto}
+nav,footer,.action,.meta{display:flex;align-items:center;justify-content:space-between}
+nav{height:82px}svg{width:172px}a{color:inherit;text-decoration:none}nav a:hover{color:#ff454e}
+main{padding:clamp(44px,7vh,90px) 0}
+h1{font-size:clamp(33px,4.4vw,66px);letter-spacing:-.05em;line-height:1.15;margin:14px 0 38px}
+.tag{font:bold 12px monospace;letter-spacing:2px;color:#ff4249}
+.tag:before{content:"";display:inline-block;width:27px;height:11px;margin-right:12px;background:repeating-linear-gradient(90deg,#ff313b 0 5px,transparent 5px 9px);transform:skew(-24deg)}
+.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.card{border:1px solid #303139;border-radius:20px;background:#141519;overflow:hidden;transition:.2s}
+.card:hover,.card:focus-visible{transform:translateY(-4px);border-color:#ef3540}
+.pic{display:flex;align-items:center;justify-content:center;height:clamp(254px,23vw,318px);background:radial-gradient(ellipse at 50% 64%,var(--glow),transparent 72%),repeating-linear-gradient(-55deg,#ffffff05 0 1px,transparent 1px 14px),#101115}
+img{max-width:83%;max-height:80%;border:9px solid #191a1e;outline:1px solid #55565b;border-radius:16px;box-shadow:0 5px #060608,0 14px 28px #000b}
+.round{border-radius:50%}.info{padding:20px}.meta,footer,nav a{font-size:14px;color:#aaaeb9}.meta b{color:#eee;letter-spacing:1px}
+.case{width:98%;max-width:none;max-height:none;box-shadow:none;outline:0;border:0;filter:drop-shadow(0 13px 10px #0009)}
+h2{font-size:clamp(21px,1.9vw,26px);letter-spacing:-.035em;margin:7px 0 20px}
+.action{border-top:1px solid #313137;padding-top:17px;font-size:15px}.action b{font:24px Arial;color:#ff434d}
+footer{border-top:1px solid #26272a;padding:24px 0}
+@media(min-width:1140px){.pic{height:clamp(228px,19.5vw,268px)}}
+@media(max-width:1139px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}main{max-width:820px}.case{max-width:354px}h2{font-size:24px}}
+@media(max-width:636px){.grid{grid-template-columns:1fr}main{max-width:460px}nav svg{width:min(33%,132px)}nav a{font-size:12px}.pic{height:clamp(210px,62vw,280px)}footer{font-size:12px}}
+@media(prefers-reduced-motion:reduce){.card{transition:none}.card:hover,.card:focus-visible{transform:none}}
+</style><header><nav><svg viewBox="0 0 2480 311" role="img" aria-label="UR Dash">
+<defs><image id="art" href="logo.png" width="1598" height="311"/></defs>
+<svg width="763" height="311" viewBox="0 0 763 311" overflow="hidden"><use href="#art"/></svg>
+<svg x="840" width="1640" height="311" viewBox="835 83 763 145" overflow="hidden"><use href="#art"/></svg></svg><a href="golf.html#candidate">Golf 7 · Тестовая 0.9.0-rc19 ↗</a></nav></header>
+<main><div class="tag">UR DASH</div><h1>Выберите устройство</h1><div class="grid">
+<a class="card" href="golf.html">
+<div class="pic" style="--glow:#731524"><img class="" src="golf.png" alt="Экран Volkswagen Golf 7"></div>
+<div class="info"><div class="meta"><b>MQB</b><span id="golf-version">v0.8.12</span></div><h2>Volkswagen Golf 7</h2>
+<div class="action">Обновления и симулятор<b>→</b></div></div></a>
+<a class="card" href="porsche.html">
+<div class="pic" style="--glow:#635031"><img class="round" src="porsche.png" alt="Экран Porsche 992"></div>
+<div class="info"><div class="meta"><b>MG1</b><span id="porsche-version">v0.7.5</span></div><h2>Porsche 992</h2>
+<div class="action">Обновления и симулятор<b>→</b></div></div></a>
+<a class="card" href="supra.html">
+<div class="pic" style="--glow:#243f73"><img class="" src="supra.png" alt="Экран Toyota Supra"></div>
+<div class="info"><div class="meta"><b>A90</b><span id="supra-version">v0.7.20</span></div><h2>Toyota Supra</h2>
+<div class="action">Обновления и симулятор<b>→</b></div></div></a>
+<a class="card" href="haldex.html">
+<div class="pic" style="--glow:#14545a"><img class="case" src="haldex.png" alt="Модель корпуса контроллера UR Haldex V4"></div>
+<div class="info"><div class="meta"><b>MQB · GEN 5</b><span id="hx-version">Демо · v0.3.0-rc6</span></div><h2>UR Haldex</h2>
+<div class="action">Обновления и симулятор<b>→</b></div></div></a></div></main><footer><b>UR DASH</b><a href="THIRD-PARTY-NOTICES.txt">Лицензии компонентов</a></footer></html>
