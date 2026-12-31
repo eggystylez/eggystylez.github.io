@@ -26,7 +26,11 @@ input.addEventListener('change', async () => {
     const hash = new Uint8Array(await crypto.subtle.digest('SHA-256',bytes))
     if (input.files[0]!==file) return
     const hex = Array.from(hash,b=>b.toString(16).padStart(2,'0')).join('')
-    report('computed','Сравните SHA-256 с суммой вашего комплекта. Совместимость с платой здесь не проверяется.')
+    const {version,sha256} = input.dataset
+    if (file.name === 'UR-Haldex-'+version+'-OTA.bin') {
+      if (hex === sha256) report('computed','SHA-256 совпадает с выпуском '+version+'. Сверьте модель платы.')
+      else report('wrong','SHA-256 не совпадает с выпуском '+version+'. Не устанавливайте этот файл.')
+    } else report('computed','Сравните SHA-256 с суммой вашего комплекта. Совместимость с платой здесь не проверяется.')
     const value = document.createElement('code')
     value.textContent = hex
     result.append(value)
