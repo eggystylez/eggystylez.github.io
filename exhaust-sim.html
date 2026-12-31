@@ -5,22 +5,47 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="dark">
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'none'; form-action 'none'; object-src 'none'; base-uri 'none'">
-  <title>Симулятор заслонок · KULT Exhaust MQB</title>
+  <title>Симулятор KULT Exhaust — управление двумя заслонками</title>
+  <meta name="description" content="Задайте обороты двигателя и положение педали газа, запустите пример разгона и посмотрите, когда сработает каждая заслонка KULT Exhaust.">
+  <link rel="canonical" href="https://eggystylez.github.io/exhaust-sim.html">
+  <link rel="icon" type="image/x-icon" href="favicon.ico" sizes="16x16 32x32 48x48 64x64">
+  <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:site_name" content="KULT Engineering">
+  <meta property="og:title" content="Симулятор KULT Exhaust — управление двумя заслонками">
+  <meta property="og:description" content="Задайте обороты двигателя и положение педали газа, запустите пример разгона и посмотрите, когда сработает каждая заслонка KULT Exhaust.">
+  <meta property="og:url" content="https://eggystylez.github.io/exhaust-sim.html">
+  <meta property="og:image" content="https://eggystylez.github.io/og-exhaust.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Плата контроллера выхлопных заслонок KULT Exhaust">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Симулятор KULT Exhaust — управление двумя заслонками">
+  <meta name="twitter:description" content="Задайте обороты двигателя и положение педали газа, запустите пример разгона и посмотрите, когда сработает каждая заслонка KULT Exhaust.">
+  <meta name="twitter:image" content="https://eggystylez.github.io/og-exhaust.jpg">
+  <meta name="twitter:image:alt" content="Плата контроллера выхлопных заслонок KULT Exhaust">
   <link rel="stylesheet" href="site.css?v=517ed6061e69">
   <link rel="stylesheet" href="exhaust-sim.css?v=f192a8ecec21">
   <script defer src="exhaust-sim.js?v=aef642abbc0a"></script>
+  <link rel="stylesheet" href="portal.css?v=1d0658c90a48">
+  <script defer src="portal.js?v=90035d930575"></script>
 </head>
 <body>
+<a class="skip-link" href="#main">К содержанию</a>
 <header class="site-header">
   <nav class="wrap" aria-label="Продукты KULT">
     <a class="brand" href="index.html" aria-label="KULT Engineering — все устройства"><img class="brand-logo" src="engineering.svg?v=9e434978d655" width="136" height="58" alt="KULT Engineering"></a>
     <a href="dash.html">Dash</a>
     <a href="haldex.html">Haldex</a>
     <a href="exhaust.html" aria-current="true">Exhaust</a>
+    <a class="help-link" href="help.html">Инструкции</a>
+    <a class="order-link" href="order.html"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11a9 8 0 0 1-9 8H5l-3 2 1.8-6.7A9 8 0 1 1 21 11ZM8 10h8m-8 4h5"/></svg>Как заказать</a>
   </nav>
 </header>
   <nav class="wrap crumbs" aria-label="Навигация"><a href="index.html">Устройства</a><a href="exhaust.html">KULT Exhaust</a><span aria-current="page">Симулятор</span></nav>
-  <main class="wrap">
+  <main id="main" tabindex="-1" class="wrap">
     <div class="title">
       <h1>KULT <span>Exhaust</span></h1>
       <button id="reset" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11a9 9 0 1 1 2.4 7M3 5v6h6"/></svg>Сбросить</button>
@@ -102,6 +127,10 @@
         <p>В режиме «Откл.», при потере данных CAN, на оборотах ниже 500 об/мин и в положениях P, R, N симулятор снимает команду. Положение заслонки в этом случае неизвестно.</p>
       </details>
     </section>
-  </main>
+  </main><footer class="site-footer"><div class="wrap"><a href="exhaust.html">← KULT Exhaust</a><nav aria-label="Справка">
+      <a href="order.html">Как заказать</a><a href="help.html">Инструкции</a>
+      <a href="roadmap.html">Развитие</a><a href="order.html#contact">Контакты</a>
+      <a href="https://t.me/eggystylez" rel="noreferrer noopener" target="_blank">@eggystylez</a>
+    </nav></div></footer>
 </body>
 </html>

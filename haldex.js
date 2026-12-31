@@ -3,6 +3,7 @@ const get = id => document.getElementById(id)
 const input = get('ota')
 const result = get('result')
 function report(state, text) {
+  input.setAttribute('aria-invalid', String(state === 'wrong'))
   result.dataset.state = state
   result.textContent = text
 }

@@ -4,27 +4,51 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'none'; form-action 'none'; object-src 'none'; base-uri 'none'">
-  <title>KULT Exhaust MQB · Симулятор и обновления</title>
-  <meta name="description" content="Плата KULT Exhaust MQB в 3D, симулятор двух выхлопных заслонок и проверка контрольной суммы прошивки.">
+  <title>KULT Exhaust — контроллер двух выхлопных заслонок MQB</title>
+  <meta name="description" content="Рассмотрите плату KULT Exhaust в 3D. Проверьте в демо, как обороты и положение педали газа влияют на каждую из двух выхлопных заслонок.">
+  <link rel="canonical" href="https://eggystylez.github.io/exhaust.html">
+  <link rel="icon" type="image/x-icon" href="favicon.ico" sizes="16x16 32x32 48x48 64x64">
+  <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:site_name" content="KULT Engineering">
+  <meta property="og:title" content="KULT Exhaust — контроллер двух выхлопных заслонок MQB">
+  <meta property="og:description" content="Рассмотрите плату KULT Exhaust в 3D. Проверьте в демо, как обороты и положение педали газа влияют на каждую из двух выхлопных заслонок.">
+  <meta property="og:url" content="https://eggystylez.github.io/exhaust.html">
+  <meta property="og:image" content="https://eggystylez.github.io/og-exhaust.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Плата контроллера выхлопных заслонок KULT Exhaust">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="KULT Exhaust — контроллер двух выхлопных заслонок MQB">
+  <meta name="twitter:description" content="Рассмотрите плату KULT Exhaust в 3D. Проверьте в демо, как обороты и положение педали газа влияют на каждую из двух выхлопных заслонок.">
+  <meta name="twitter:image" content="https://eggystylez.github.io/og-exhaust.jpg">
+  <meta name="twitter:image:alt" content="Плата контроллера выхлопных заслонок KULT Exhaust">
   <link rel="stylesheet" href="site.css?v=517ed6061e69">
   <link rel="stylesheet" href="haldex.css?v=0b898ce3c9bc">
   <link rel="stylesheet" href="views.css?v=0a76e0824d62">
   <link rel="stylesheet" href="exhaust.css?v=b622fbf20e1f">
   
-  <script defer src="views.js?v=c96264359345"></script>
+  <script defer src="views.js?v=b0eef900f0e8"></script>
   <script defer src="exhaust-data.js?v=b6cf2085e6aa"></script>
-  <script defer src="exhaust.js?v=9ecc975891bf"></script>
+  <script defer src="exhaust.js?v=739f119e124e"></script>
+  <link rel="stylesheet" href="portal.css?v=1d0658c90a48">
+  <script defer src="portal.js?v=90035d930575"></script>
 </head>
 <body>
+<a class="skip-link" href="#main">К содержанию</a>
 <header class="site-header">
   <nav class="wrap" aria-label="Продукты KULT">
     <a class="brand" href="index.html" aria-label="KULT Engineering — все устройства"><img class="brand-logo" src="engineering.svg?v=9e434978d655" width="136" height="58" alt="KULT Engineering"></a>
     <a href="dash.html">Dash</a>
     <a href="haldex.html">Haldex</a>
     <a href="exhaust.html" aria-current="true">Exhaust</a>
+    <a class="help-link" href="help.html">Инструкции</a>
+    <a class="order-link" href="order.html"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11a9 8 0 0 1-9 8H5l-3 2 1.8-6.7A9 8 0 1 1 21 11ZM8 10h8m-8 4h5"/></svg>Как заказать</a>
   </nav>
 </header>
-<main>
+<main id="main" tabindex="-1">
   <nav class="wrap crumbs" aria-label="Навигация"><a href="index.html">Устройства</a><span aria-current="page">KULT Exhaust</span></nav>
   <section class="hero" aria-labelledby="product">
     <div class="wrap intro">
@@ -32,6 +56,10 @@
         <div class="tag">MQB · Плата R0.2</div>
         <h1 id="product">KULT <span>Exhaust</span></h1>
         <p>Контроллер двух выхлопных заслонок. Измените обороты и положение педали газа в симуляторе, чтобы увидеть, когда откроется каждая заслонка.</p>
+        <div class="offer" id="offer">
+          <strong>В разработке</strong>
+          <a href="order.html?model=exhaust">Узнать о старте<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a>
+        </div>
         <div class="actions">
           <a class="btn primary" id="sim" href="exhaust-sim.html">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 4v16l13-8Z" stroke-linejoin="round"/></svg>Симулятор
@@ -61,11 +89,11 @@
           <h3>Проверка файла</h3>
           <p>Выберите файл .bin и вставьте SHA-256 из комплекта для сравнения. Файл остаётся на вашем устройстве.</p>
           <div class="actions">
-            <label class="btn" for="ota"><input type="file" id="ota" accept=".bin">Выбрать файл</label>
+            <label class="btn" for="ota"><input type="file" aria-describedby="result" id="ota" accept=".bin">Выбрать файл</label>
             <span id="filename" class="spec">Файл не выбран</span>
           </div>
           <label class="sum" for="expected">Ожидаемая сумма SHA-256</label>
-          <input id="expected" placeholder="64 символа" autocomplete="off" spellcheck="false">
+          <input id="expected" aria-describedby="result" placeholder="64 символа" autocomplete="off" spellcheck="false">
           <output id="result" for="ota expected" aria-live="polite"></output>
         </div>
       </article>
@@ -73,10 +101,14 @@
       <details id="file-guide">
         <summary>Как проверить прошивку</summary>
         <p>Сверьте название устройства и ревизию платы с описанием выпуска. Для сравнения выберите файл и укажите контрольную сумму из того же комплекта. Совпадение подтверждает, что содержимое файла соответствует указанной сумме. Совместимость с контроллером проверяйте отдельно.</p>
-      </details>
+      </details><nav class="support-links" aria-label="Помощь с обновлением"><a class="link" href="order.html?model=exhaust&amp;mode=support">Помощь с обновлением</a><a class="link" href="help.html#faq">Частые вопросы</a></nav>
     </section>
   </div>
 </main>
-<footer class="site-footer"><div class="wrap"><a href="index.html">← Все устройства</a><span>KULT Engineering</span></div></footer>
+<footer class="site-footer"><div class="wrap"><a href="index.html">← Все устройства</a><span>KULT Engineering</span><nav aria-label="Справка">
+      <a href="order.html">Как заказать</a><a href="help.html">Инструкции</a>
+      <a href="roadmap.html">Развитие</a><a href="order.html#contact">Контакты</a>
+      <a href="https://t.me/eggystylez" rel="noreferrer noopener" target="_blank">@eggystylez</a>
+    </nav></div></footer>
 </body>
 </html>

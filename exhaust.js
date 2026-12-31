@@ -25,6 +25,9 @@
   const input = get('ota'), expected = get('expected'), result = get('result')
   let digest = ''
   function report(state, message) {
+    const invalidSum = state === 'wrong' && Boolean(digest)
+    expected.setAttribute('aria-invalid', String(invalidSum))
+    input.setAttribute('aria-invalid', String(state === 'wrong' && !digest))
     result.dataset.state = state
     result.textContent = message
     if (digest) {

@@ -25,13 +25,14 @@
       '<div class="rotation" role="slider" tabindex="0" aria-label="Ракурс модели" aria-valuemin="0" aria-valuemax="352.5">'+
       '<img class="still" draggable="false" alt="" width="960" height="560"><div class="crop"></div></div>'+
       '<div class="view-tools">'+control('prev','Повернуть влево')+control('play','Начать вращение')+
-      '<span class="view-hint" role="status">Потяните для поворота</span>'+control('reset','Исходный ракурс')+control('next','Повернуть вправо')+'</div>'
+      '<span class="view-hint" aria-live="off">Потяните для поворота</span>'+control('reset','Исходный ракурс')+control('next','Повернуть вправо')+'</div>'
     const find = cls => root.querySelector('.'+cls)
     const slider=find('rotation'), still=find('still'), crop=find('crop'), atlas=new Image()
     atlas.className='angles'
     atlas.draggable=false
     atlas.alt=''
     const play=find('play'), hint=find('view-hint')
+    let observer
     let frame=first, timer=null, drag=null, loading=false, ready=false
     still.src=product+'-view.webp'
     still.alt=products[product].join(' · ')
@@ -48,6 +49,8 @@
     }
     function stop() {
       clearInterval(timer)
+      observer?.disconnect()
+      document.removeEventListener('visibilitychange',onHidden)
       timer=null
       play.innerHTML=icon('play')
       play.title='Начать вращение'
@@ -79,12 +82,18 @@
       paint()
     }
     function step(by) {stop();move(frame+by)}
+    function onHidden(){if(document.hidden)stop()}
     play.onclick=()=>{
       if(timer){stop();paint();return}
       load()
       play.innerHTML=icon('stop')
       play.title='Остановить вращение'
       play.setAttribute('aria-label',play.title)
+      if('IntersectionObserver' in window) {
+        observer = new IntersectionObserver(items=>{if(!items.at(-1).isIntersecting)stop()})
+        observer.observe(slider)
+      }
+      document.addEventListener('visibilitychange',onHidden)
       timer=setInterval(()=>{if(ready)move(frame+1)},95)
     }
     find('prev').onclick=()=>step(-2)
@@ -113,13 +122,13 @@
     }else{
       find('expand').onclick=()=>{
         stop()
-        show(product,frame,last=>move(last))
+        show(product,frame,last=>move(last),find('expand'))
       }
     }
     move(first)
     return {stop,angle:()=>frame}
   }
-  function show(product,angle=0,onClose) {
+  function show(product,angle=0,onClose,opener) {
     const [name,note]=products[product]
     const modal=document.createElement('dialog')
     modal.className='viewer-dialog'
@@ -131,13 +140,14 @@
       big.stop()
       modal.remove()
       onClose?.(big.angle())
+      opener?.focus({preventScroll:true})
     }
     modal.showModal()
   }
   for (const btn of document.querySelectorAll('[data-view]')) {
     const target=btn.querySelector('span') || btn
     target.insertAdjacentHTML('afterbegin',icon('cube'))
-    btn.onclick=()=>show(btn.dataset.view)
+    btn.onclick=()=>show(btn.dataset.view,0,null,btn)
   }
   for (const stage of document.querySelectorAll('[data-turntable]')) {
     viewer(stage,stage.dataset.turntable,0)

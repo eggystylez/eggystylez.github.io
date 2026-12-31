@@ -6,24 +6,49 @@
   <meta name="color-scheme" content="dark">
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'none'; form-action 'none'; object-src 'none'; base-uri 'none'">
   
-<title>KULT Haldex · Симулятор и обновления</title>
+<title>KULT Haldex — контроллер полного привода MQB Gen 5</title>
+  <meta name="description" content="Попробуйте профили и карты в симуляторе KULT Haldex. Посмотрите, как контроллер работает с KULT Dash, и проверьте контрольную сумму своего файла OTA.">
+  <link rel="canonical" href="https://eggystylez.github.io/haldex.html">
+  <link rel="icon" type="image/x-icon" href="favicon.ico" sizes="16x16 32x32 48x48 64x64">
+  <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:site_name" content="KULT Engineering">
+  <meta property="og:title" content="KULT Haldex — контроллер полного привода MQB Gen 5">
+  <meta property="og:description" content="Попробуйте профили и карты в симуляторе KULT Haldex. Посмотрите, как контроллер работает с KULT Dash, и проверьте контрольную сумму своего файла OTA.">
+  <meta property="og:url" content="https://eggystylez.github.io/haldex.html">
+  <meta property="og:image" content="https://eggystylez.github.io/og-haldex.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Корпус контроллера KULT Haldex для MQB Gen 5">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="KULT Haldex — контроллер полного привода MQB Gen 5">
+  <meta name="twitter:description" content="Попробуйте профили и карты в симуляторе KULT Haldex. Посмотрите, как контроллер работает с KULT Dash, и проверьте контрольную сумму своего файла OTA.">
+  <meta name="twitter:image" content="https://eggystylez.github.io/og-haldex.jpg">
+  <meta name="twitter:image:alt" content="Корпус контроллера KULT Haldex для MQB Gen 5">
   <link rel="stylesheet" href="site.css?v=517ed6061e69">
   <link rel="stylesheet" href="haldex.css?v=0b898ce3c9bc">
 <link rel="stylesheet" href="views.css?v=0a76e0824d62">
-<script defer src="views.js?v=c96264359345"></script>
+<script defer src="views.js?v=b0eef900f0e8"></script>
   
-  <script defer src="haldex.js?v=26c44040dd16"></script>
+  <script defer src="haldex.js?v=2b7d9386f680"></script>
+  <link rel="stylesheet" href="portal.css?v=1d0658c90a48">
+  <script defer src="portal.js?v=90035d930575"></script>
 </head>
 <body>
+<a class="skip-link" href="#main">К содержанию</a>
 <header class="site-header">
   <nav class="wrap" aria-label="Продукты KULT">
     <a class="brand" href="index.html" aria-label="KULT Engineering — все устройства"><img class="brand-logo" src="engineering.svg?v=9e434978d655" width="136" height="58" alt="KULT Engineering"></a>
     <a href="dash.html">Dash</a>
     <a href="haldex.html" aria-current="true">Haldex</a>
     <a href="exhaust.html">Exhaust</a>
+    <a class="help-link" href="help.html">Инструкции</a>
+    <a class="order-link" href="order.html"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11a9 8 0 0 1-9 8H5l-3 2 1.8-6.7A9 8 0 1 1 21 11ZM8 10h8m-8 4h5"/></svg>Как заказать</a>
   </nav>
 </header>
-<main>
+<main id="main" tabindex="-1">
   <nav class="wrap crumbs" aria-label="Навигация"><a href="index.html">Устройства</a><span aria-current="page">KULT Haldex</span></nav>
   <section class="hero" aria-labelledby="product">
     <div class="wrap intro">
@@ -31,13 +56,17 @@
         <div class="tag">MQB · Gen 5</div>
         <h1 id="product">KULT <span>Haldex</span></h1>
         <p>Контроллер полного привода. Переключайте профили и редактируйте карты в симуляторе без подключения к автомобилю.</p>
+        <div class="offer" id="offer">
+          <strong>Цена по запросу</strong>
+          <a href="order.html?model=haldex">Уточнить цену<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a>
+        </div>
         <div class="actions">
-          <a class="btn primary" id="sim" href="KULT-Haldex-0.3.0-rc6-Golf-1.0.0-rc2-SIM.html">
+          <a class="btn primary" id="sim" href="haldex-sim.html">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 4v16l13-8Z" stroke-linejoin="round"/></svg>Симулятор
           </a>
           <a class="btn" href="#updates">Обновления<svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" fill="none" aria-hidden="true"><path d="M12 3v17m-7-7 7 7 7-7" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
         </div>
-        <a id="bench" href="UR_Dash_MQB_Golf_7_1.0.0-rc2_SIM.html">Стенд с KULT Dash Golf 7 · 1.0.0-rc2 →</a>
+        <a id="bench" href="golf-test-sim.html">Стенд с KULT Dash Golf 7 · 1.0.0-rc3 →</a>
       </div>
       <div class="turntable" data-turntable="haldex">
         <img src="haldex-view.webp" width="960" height="560" alt="Корпус KULT Haldex V6">
@@ -57,9 +86,9 @@
           </div>
           <div class="check">
             <h3>Контрольная сумма OTA</h3>
-            <p>Прошивки на сайте не размещены. Выберите свой файл, чтобы вычислить SHA-256 в браузере. Файл останется на вашем устройстве.</p>
+            <p>Прошивки на сайте не размещены. Выберите свой файл, чтобы вычислить SHA-256 в браузере. Файл останется на вашем устройстве.</p><p id="file-rule" class="filename-rule">Выберите UR-Haldex-…-OTA.bin из комплекта. Сохраните исходное имя файла.</p>
             <div class="actions">
-              <label class="btn" for="ota"><input type="file" id="ota" accept=".bin">Вычислить SHA-256</label>
+              <label class="btn" for="ota"><input type="file" aria-describedby="file-rule result" id="ota" accept=".bin">Вычислить SHA-256</label>
               
             </div>
             <output id="result" for="ota" aria-live="polite"></output>
@@ -79,10 +108,14 @@
         <li>На стоянке обеспечьте стабильное питание. Подключитесь к сети своего контроллера и откройте <b>192.168.50.1</b> в браузере.</li>
         <li>В панели Haldex откройте «Прошивка», выберите OTA и нажмите «Обновить с устройства». Выберите файл приложения для своей платы. Образы LittleFS, USB и прошивка Golf не подходят.</li>
         <li>Дождитесь перезапуска, сохраняя питание. Подключитесь снова и проверьте версию в панели контроллера.</li>
-      </ol>
+      </ol><nav class="support-links" aria-label="Помощь с обновлением"><a class="link" href="order.html?model=haldex&amp;mode=support">Помощь с обновлением</a><a class="link" href="help.html#faq">Частые вопросы</a></nav>
     </section>
   </div>
 </main>
-<footer class="site-footer"><div class="wrap"><a href="index.html">← Все устройства</a><span>KULT Engineering</span></div></footer>
+<footer class="site-footer"><div class="wrap"><a href="index.html">← Все устройства</a><span>KULT Engineering</span><nav aria-label="Справка">
+      <a href="order.html">Как заказать</a><a href="help.html">Инструкции</a>
+      <a href="roadmap.html">Развитие</a><a href="order.html#contact">Контакты</a>
+      <a href="https://t.me/eggystylez" rel="noreferrer noopener" target="_blank">@eggystylez</a>
+    </nav></div></footer>
 </body>
 </html>

@@ -3,29 +3,53 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>KULT Dash — Выбор автомобиля</title>
-  <meta name="description" content="Выберите дисплей KULT Dash для Volkswagen Golf 7, Porsche 992 или Toyota GR Supra.">
+  <title>KULT Dash — дисплеи для Golf 7, Porsche 992 и GR Supra</title>
+  <meta name="description" content="Сравните дисплеи KULT Dash для Volkswagen Golf 7, Porsche 992 и Toyota GR Supra A90. Откройте обзор в 3D, симулятор и историю версий своей модели.">
+  <link rel="canonical" href="https://eggystylez.github.io/dash.html">
+  <link rel="icon" type="image/x-icon" href="favicon.ico" sizes="16x16 32x32 48x48 64x64">
+  <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:site_name" content="KULT Engineering">
+  <meta property="og:title" content="KULT Dash — дисплеи для Golf 7, Porsche 992 и GR Supra">
+  <meta property="og:description" content="Сравните дисплеи KULT Dash для Volkswagen Golf 7, Porsche 992 и Toyota GR Supra A90. Откройте обзор в 3D, симулятор и историю версий своей модели.">
+  <meta property="og:url" content="https://eggystylez.github.io/dash.html">
+  <meta property="og:image" content="https://eggystylez.github.io/og-dash.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Три дисплея KULT Dash для Golf 7, Porsche 992 и Toyota GR Supra">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="KULT Dash — дисплеи для Golf 7, Porsche 992 и GR Supra">
+  <meta name="twitter:description" content="Сравните дисплеи KULT Dash для Volkswagen Golf 7, Porsche 992 и Toyota GR Supra A90. Откройте обзор в 3D, симулятор и историю версий своей модели.">
+  <meta name="twitter:image" content="https://eggystylez.github.io/og-dash.jpg">
+  <meta name="twitter:image:alt" content="Три дисплея KULT Dash для Golf 7, Porsche 992 и Toyota GR Supra">
   <link rel="stylesheet" href="site.css?v=517ed6061e69">
   <link rel="stylesheet" href="views.css?v=0a76e0824d62">
   <meta http-equiv="Content-Security-Policy" content="connect-src 'none'; form-action 'none'; base-uri 'none'; object-src 'none'">
-  <script defer src="views.js?v=c96264359345"></script>
+  <script defer src="views.js?v=b0eef900f0e8"></script>
+  <link rel="stylesheet" href="portal.css?v=1d0658c90a48">
+  <script defer src="portal.js?v=90035d930575"></script>
 </head>
 <body>
+<a class="skip-link" href="#main">К содержанию</a>
 <header class="site-header">
   <nav class="wrap" aria-label="Продукты KULT">
     <a class="brand" href="index.html" aria-label="KULT Engineering — все устройства"><img class="brand-logo" src="engineering.svg?v=9e434978d655" width="136" height="58" alt="KULT Engineering"></a>
     <a href="dash.html" aria-current="true">Dash</a>
     <a href="haldex.html">Haldex</a>
     <a href="exhaust.html">Exhaust</a>
+    <a class="help-link" href="help.html">Инструкции</a>
+    <a class="order-link" href="order.html"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11a9 8 0 0 1-9 8H5l-3 2 1.8-6.7A9 8 0 1 1 21 11ZM8 10h8m-8 4h5"/></svg>Как заказать</a>
   </nav>
 </header>
-<main class="wrap picker">
+<main id="main" tabindex="-1" class="wrap picker">
   <nav class="wrap crumbs" aria-label="Навигация"><a href="index.html">Устройства</a><span aria-current="page">KULT Dash</span></nav>
   <h1>Выберите автомобиль</h1>
   <div class="models">
     <div class="choice">
-      <a class="card" href="golf.html" aria-labelledby="label-golf" aria-describedby="hint-golf">
-        <div class="stage"><img src="golf-view.webp" alt="" width="960" height="560"></div>
+      <a class="card" href="golf.html">
+        <div class="stage"><img src="golf-view.webp" srcset="golf-small.webp 432w, golf-view.webp 960w" sizes="(max-width: 510px) 32vw, (max-width: 780px) 36vw, (max-width: 1420px) 29vw, 404px" alt="" width="960" height="560"></div>
         <div class="summary">
           <h2 id="label-golf">Volkswagen <span>Golf 7</span></h2>
           <p id="hint-golf">Дисплей в центральном дефлекторе</p>
@@ -35,8 +59,8 @@
       <button type="button" class="view-shortcut" data-view="golf" aria-label="Дисплей Golf 7 в 3D" aria-haspopup="dialog">3D</button>
     </div>
     <div class="choice">
-      <a class="card" href="porsche.html" aria-labelledby="label-porsche" aria-describedby="hint-porsche">
-        <div class="stage"><img src="porsche-view.webp" alt="" width="960" height="560"></div>
+      <a class="card" href="porsche.html">
+        <div class="stage"><img src="porsche-view.webp" srcset="porsche-small.webp 432w, porsche-view.webp 960w" sizes="(max-width: 510px) 32vw, (max-width: 780px) 36vw, (max-width: 1420px) 29vw, 404px" alt="" width="960" height="560"></div>
         <div class="summary">
           <h2 id="label-porsche">Porsche <span>992</span></h2>
           <p id="hint-porsche">Круглый дисплей 1,85″ · Концепт корпуса</p>
@@ -46,8 +70,8 @@
       <button type="button" class="view-shortcut" data-view="porsche" aria-label="Концепт корпуса Porsche 992 в 3D" aria-haspopup="dialog">3D</button>
     </div>
     <div class="choice">
-      <a class="card" href="supra.html" aria-labelledby="label-supra" aria-describedby="hint-supra">
-        <div class="stage"><img src="supra-view.webp" alt="" width="960" height="560"></div>
+      <a class="card" href="supra.html">
+        <div class="stage"><img src="supra-view.webp" srcset="supra-small.webp 432w, supra-view.webp 960w" sizes="(max-width: 510px) 32vw, (max-width: 780px) 36vw, (max-width: 1420px) 29vw, 404px" alt="" width="960" height="560"></div>
         <div class="summary">
           <h2 id="label-supra">Toyota <span>GR Supra</span></h2>
           <p id="hint-supra">Вертикальный дисплей в рамке</p>
@@ -57,8 +81,13 @@
       <button type="button" class="view-shortcut" data-view="supra" aria-label="Дисплей Toyota GR Supra в 3D" aria-haspopup="dialog">3D</button>
     </div>
   </div>
-  <div class="candidate"><a href="golf.html#candidate">Golf 7 · Тестовая 1.0.0-rc2 ↗</a></div>
+  <div class="candidate"><a href="golf.html#candidate">Golf 7 · Тестовая 1.0.0-rc3 ↗</a></div>
+<nav class="services" aria-label="Заказ и поддержка"><a href="order.html"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11a9 8 0 0 1-9 8H5l-3 2 1.8-6.7A9 8 0 1 1 21 11ZM8 10h8m-8 4h5"/></svg>Как заказать<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a><a href="help.html"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6C8 3 5 4 2 4v14c3 0 6-1 10 2 4-3 7-2 10-2V4c-3 0-6-1-10 2Zm0 0v14"/></svg>Инструкции<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a><a href="roadmap.html"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 19V5m0 14h18M6 14l5-6 4 4 6-8m-5 0h5v5"/></svg>Развитие<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a></nav>
 </main>
-<footer class="site-footer"><div class="wrap"><a href="index.html">← Все устройства</a><span><a href="THIRD-PARTY-NOTICES.txt">Лицензии компонентов</a></span></div></footer>
+<footer class="site-footer"><div class="wrap"><a href="index.html">← Все устройства</a><span><a href="THIRD-PARTY-NOTICES.txt">Лицензии компонентов</a></span><nav aria-label="Справка">
+      <a href="order.html">Как заказать</a><a href="help.html">Инструкции</a>
+      <a href="roadmap.html">Развитие</a><a href="order.html#contact">Контакты</a>
+      <a href="https://t.me/eggystylez" rel="noreferrer noopener" target="_blank">@eggystylez</a>
+    </nav></div></footer>
 </body>
 </html>
