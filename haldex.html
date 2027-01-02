@@ -28,11 +28,11 @@
   <meta name="twitter:image" content="https://eggystylez.github.io/og-haldex.jpg">
   <meta name="twitter:image:alt" content="Корпус контроллера KULT Haldex для MQB Gen 5">
   <link rel="stylesheet" href="site.css?v=517ed6061e69">
-  <link rel="stylesheet" href="haldex.css?v=0b898ce3c9bc">
+  <link rel="stylesheet" href="haldex.css?v=cb1822bce8c7">
 <link rel="stylesheet" href="views.css?v=0a76e0824d62">
 <script defer src="views.js?v=b0eef900f0e8"></script>
   
-  <script defer src="haldex.js?v=446134f0a0bd"></script>
+  <script defer src="haldex.js?v=0cae75438f1d"></script>
   <link rel="stylesheet" href="portal.css?v=1d0658c90a48">
   <script defer src="portal.js?v=90035d930575"></script>
 </head>
@@ -66,7 +66,7 @@
           </a>
           <a class="btn" href="#updates">Обновления<svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" fill="none" aria-hidden="true"><path d="M12 3v17m-7-7 7 7 7-7" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
         </div>
-        <a id="bench" href="golf-sim.html">Стенд Golf 1.0.0 с демо Haldex 0.3.0-rc6 →</a>
+        <a id="bench" href="golf-test-sim.html">Стенд Golf 1.0.4-rc4 с демо Haldex 0.3.0-rc6 →</a>
       </div>
       <div class="turntable" data-turntable="haldex">
         <img src="haldex-view.webp" width="960" height="560" alt="Корпус KULT Haldex V6">
@@ -79,31 +79,36 @@
       <noscript>Для проверки файла и запуска симулятора нужен JavaScript.</noscript>
       <div id="catalogue">
         <article>
-          <div class="release">
-            <div class="version"><h3 id="version">v1.0.0</h3><span id="channel">Выпуск</span><time id="date">31.12.2026</time></div>
-            <p id="change">Семь карт, диагностика J492 и сравнение поездок. При обновлении с 1.0.0-rc2 через OTA сохраняются настройки, карты и привязка к дисплею.</p>
+          <div><div class="release">
+            <div class="version"><h3 id="version">v1.0.2</h3><span id="channel">Выпуск</span><time id="date">01.01.2027</time></div>
+            <p id="change">Уточнена диагностика ограничений блока J492 для Gen 5. При обновлении по Wi-Fi сохраняются семь карт и привязка к дисплею.</p>
             <div class="spec">LILYGO T-2CAN S3 · 16 МБ · Протокол v2</div>
           </div>
+          <div class="release" id="candidate">
+            <div class="version"><h3>v1.0.3-rc4</h3><span>Тестовая версия</span><time>02.01.2027</time></div>
+            <p>В диагностике моста CAN появились счётчики для каждого направления, время обработки и экспорт данных в JSON.</p>
+            <a class="link" href="haldex-test-sim.html">Попробовать 1.0.3-rc4 в симуляторе →</a>
+          </div></div>
           <div class="check">
             <h3>Контрольная сумма OTA</h3>
-            <p>Прошивки на сайте не размещены. Выберите свой файл, чтобы вычислить SHA-256 в браузере. Файл останется на вашем устройстве.</p><p id="file-rule" class="filename-rule">Выберите UR-Haldex-…-OTA.bin из комплекта. Сохраните исходное имя файла.</p>
+            <p>Прошивки на сайте не размещены. Выберите свой файл, чтобы вычислить SHA-256 в браузере. Файл останется на вашем устройстве.</p><p id="file-rule" class="filename-rule">Выберите UR-Haldex-…-OTA.bin или KULT-Haldex-…-OTA.bin из комплекта. Сохраните исходное имя файла.</p>
             <div class="actions">
-              <label class="btn" for="ota"><input type="file" aria-describedby="file-rule result" id="ota" data-version="1.0.0" data-sha256="ec27f2833e9fa92281fed2b86d98b78293332a28217e6adc21895ca1a704e2a1" accept=".bin">Вычислить SHA-256</label>
+              <label class="btn" for="ota"><input type="file" aria-describedby="file-rule result" id="ota" data-version="1.0.2" data-sha256="25ebe5440cc2a623e0cfe9f49c9dfc586028867118a942f23106e34dcdf1f4cb" data-test-version="1.0.3-rc4" data-test-sha256="b775b2575e922ae96db879c7fed15becb44fd77e80c438edf22d758c02e3f7d7" accept=".bin">Вычислить SHA-256</label>
               
             </div>
             <output id="result" for="ota" aria-live="polite"></output>
           </div>
         </article>
         <details id="history">
-          <summary>Ранее · <span id="previous">v0.3.0-rc4 · 27.12.2026</span></summary>
-          <p id="changes-before">Каждый контроллер получил своё имя сети. Веб-панель показывает, соответствует ли привязка плате.</p>
+          <summary>Ранее · <span id="previous">v1.0.0 · 31.12.2026</span></summary>
+          <p id="changes-before">Семь карт, диагностика J492 и сравнение поездок.</p>
           
         </details>
       </div>
     </section>
     <section id="guide">
       <h2>Как обновить контроллер</h2>
-      <p>Проверьте текущую версию. Для 1.0.0-rc1 и 1.0.0-rc2 используйте OTA приложения.
+      <p>Проверьте текущую версию в веб-панели контроллера.
       Для персональных версий 0.3.0-rc6 и более ранних сначала нужен переход через RC7.
       <a class="link" href="order.html?model=haldex&amp;mode=support">Уточнить порядок перехода</a></p>
       <ol>

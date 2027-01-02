@@ -198,8 +198,9 @@ button:focus-visible,select:focus-visible,input:focus-visible{outline:2px solid 
     .sim-home{display:inline-flex;align-items:center;min-height:44px;
       text-decoration:none;color:#ffbd24;font-weight:650}
     .sim-home:focus-visible{outline:2px solid currentColor}
+    .sim-nav span{text-align:right}
     </style></head><body>
-<div class="w"><div class="sim-nav"><a class="sim-home" href="haldex.html">← KULT Haldex</a><span>Симулятор · 1.0.0</span></div>
+<div class="w"><div class="sim-nav"><a class="sim-home" href="haldex.html">← KULT Haldex</a><span>Симулятор · 1.0.2</span></div>
 <header><h1 class="kultBrand" aria-label="KULT Haldex"><svg xmlns="http://www.w3.org/2000/svg" width="2962" height="428" viewBox="96 276 2962 428" role="img" aria-labelledby="kultLogo-name">
   <title id="kultLogo-name">KULT Haldex Horizontal</title>
   <g id="kultLogo-KULT" fill="#FFFFFF">
@@ -321,7 +322,7 @@ button:focus-visible,select:focus-visible,input:focus-visible{outline:2px solid 
 <details id="help"><summary>Как работает KULT Haldex</summary><p class="hint">После перезапуска контроллер восстанавливает последний выбор и ждёт готовности CAN.</p><p class="hint">Настраивай на стоянке. Перед заменой LittleFS экспортируй карты. Прошивка предназначена для испытаний на стенде.</p></details>
 <details><summary>Лицензии и авторы</summary><p class="hint">KULT Haldex · KULT Engineering. На базе OpenHaldex-S3 · SpringfieldVW.com · MIT. Шрифт Exo 2 · SIL Open Font License. Уведомления включены в комплект.</p></details></section>
 </main></div><div id="feedback" role="status"></div>
-<script>window.urDemo={"version": "UR-1.0.0", "maps": {"aggressive.txt": "ID\tName\tS0\tS10\tS20\tS40\tS60\tS80\tS110\tS140\tS160\nT0\t0%\t0\t0\t0\t0\t0\t0\t0\t0\t0\nT10\t10%\t0\t5\t5\t10\t5\t0\t0\t0\t0\nT25\t25%\t10\t20\t30\t35\t30\t20\t10\t5\t0\nT40\t40%\t20\t35\t50\t60\t50\t35\t20\t10\t5\nT60\t60%\t35\t55\t70\t80\t70\t55\t35\t20\t10\nT80\t80%\t50\t70\t85\t95\t90\t70\t50\t35\t20\nT100\t100%\t60\t80\t95\t100\t100\t85\t65\t45\t30\n", "conservative.txt": "ID\tName\tS0\tS10\tS20\tS40\tS60\tS80\tS110\tS140\tS160\nT0\t0%\t0\t0\t0\t0\t0\t0\t0\t0\t0\nT10\t10%\t0\t5\t5\t5\t0\t0\t0\t0\t0\nT25\t25%\t5\t15\t20\t20\t15\t10\t5\t0\t0\nT40\t40%\t10\t25\t35\t40\t30\t20\t10\t5\t0\nT60\t60%\t20\t40\t55\t60\t50\t35\t20\t10\t5\nT80\t80%\t30\t55\t70\t75\t65\t45\t30\t20\t10\nT100\t100%\t40\t65\t85\t90\t80\t60\t45\t30\t20", "danger.txt": "ID\tName\tS0\tS10\tS20\tS40\tS60\tS80\tS110\tS140\tS160\nT0\t0%\t0\t0\t5\t10\t15\t20\t25\t30\t35\nT10\t10%\t0\t5\t15\t30\t45\t55\t60\t65\t70\nT25\t25%\t0\t10\t35\t60\t75\t85\t90\t95\t95\nT40\t40%\t5\t15\t50\t75\t85\t92\t95\t98\t98\nT60\t60%\t5\t20\t60\t85\t95\t98\t100\t100\t100\nT80\t80%\t10\t25\t70\t90\t98\t100\t100\t100\t100\nT100\t100%\t10\t25\t75\t95\t100\t100\t100\t100\t100", "fwd.txt": "ID\tName\tS0\tS10\tS20\tS40\tS60\tS80\tS110\tS140\tS160\nT0\t0%\t0\t0\t0\t0\t0\t0\t0\t0\t0\nT10\t10%\t0\t0\t0\t0\t0\t0\t0\t0\t0\nT25\t25%\t0\t0\t0\t0\t0\t0\t0\t0\t0\nT40\t40%\t0\t0\t0\t0\t0\t0\t0\t0\t0\nT60\t60%\t0\t0\t0\t0\t0\t0\t0\t0\t0\nT80\t80%\t0\t0\t0\t0\t0\t0\t0\t0\t0\nT100\t100%\t0\t0\t0\t0\t0\t0\t0\t0\t0"}, "drafts": ["T\tThrottle\tS0\tS5\tS15\tS30\tS50\tS75\tS100\tS130\tS160\nT0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\nT10\t10\t0\t0\t0\t0\t0\t0\t0\t0\t0\nT25\t25\t0\t1\t2\t3\t2\t1\t0\t0\t0\nT40\t40\t2\t4\t7\t9\t8\t5\t2\t0\t0\nT60\t60\t6\t9\t14\t18\t16\t11\t6\t2\t0\nT80\t80\t12\t16\t23\t28\t25\t18\t11\t4\t0\nT100\t100\t18\t23\t32\t40\t36\t26\t16\t6\t0", "T\tThrottle\tS0\tS5\tS15\tS30\tS50\tS75\tS100\tS130\tS160\nT0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\nT10\t10\t0\t0\t0\t0\t0\t0\t0\t0\t0\nT25\t25\t0\t1\t3\t4\t3\t2\t1\t0\t0\nT40\t40\t3\t6\t10\t13\t12\t8\t4\t1\t0\nT60\t60\t10\t15\t22\t26\t24\t17\t10\t4\t0\nT80\t80\t18\t25\t34\t40\t37\t28\t18\t8\t0\nT100\t100\t26\t35\t46\t54\t51\t39\t26\t12\t0", "T\tThrottle\tS0\tS5\tS15\tS30\tS50\tS75\tS100\tS130\tS160\nT0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\nT10\t10\t0\t0\t0\t0\t0\t0\t0\t0\t0\nT25\t25\t0\t0\t1\t1\t1\t0\t0\t0\t0\nT40\t40\t2\t4\t6\t7\t6\t4\t2\t0\t0\nT60\t60\t12\t16\t21\t22\t20\t14\t8\t3\t0\nT80\t80\t30\t37\t43\t43\t40\t31\t20\t9\t0\nT100\t100\t46\t54\t60\t60\t55\t43\t30\t14\t0", "T\tThrottle\tS0\tS5\tS15\tS30\tS50\tS75\tS100\tS130\tS160\nT0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\nT10\t10\t0\t0\t0\t0\t0\t0\t0\t0\t0\nT25\t25\t0\t0\t1\t2\t3\t3\t2\t1\t0\nT40\t40\t1\t3\t6\t9\t12\t12\t9\t4\t0\nT60\t60\t4\t7\t12\t17\t22\t22\t17\t8\t0\nT80\t80\t8\t13\t20\t27\t34\t34\t26\t13\t0\nT100\t100\t14\t20\t28\t37\t46\t46\t36\t18\t0", "T\tThrottle\tS0\tS5\tS15\tS30\tS50\tS75\tS100\tS130\tS160\nT0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\nT10\t10\t0\t0\t0\t0\t0\t0\t0\t0\t0\nT25\t25\t0\t1\t1\t1\t1\t0\t0\t0\t0\nT40\t40\t2\t3\t4\t4\t3\t2\t1\t0\t0\nT60\t60\t5\t7\t9\t8\t6\t4\t2\t1\t0\nT80\t80\t9\t12\t15\t14\t11\t7\t4\t1\t0\nT100\t100\t14\t18\t22\t20\t16\t10\t6\t2\t0", "T\tThrottle\tS0\tS5\tS15\tS30\tS50\tS75\tS100\tS130\tS160\nT0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\nT10\t10\t0\t0\t0\t0\t0\t0\t0\t0\t0\nT25\t25\t0\t0\t0\t0\t0\t0\t0\t0\t0\nT40\t40\t2\t3\t2\t1\t0\t0\t0\t0\t0\nT60\t60\t12\t15\t12\t7\t3\t0\t0\t0\t0\nT80\t80\t32\t38\t32\t19\t8\t0\t0\t0\t0\nT100\t100\t54\t60\t51\t32\t14\t0\t0\t0\t0", "T\tThrottle\tS0\tS5\tS15\tS30\tS50\tS75\tS100\tS130\tS160\nT0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\nT10\t10\t0\t0\t0\t0\t0\t0\t0\t0\t0\nT25\t25\t0\t0\t0\t0\t1\t1\t1\t0\t0\nT40\t40\t0\t0\t0\t2\t5\t6\t4\t1\t0\nT60\t60\t0\t0\t0\t6\t13\t17\t13\t5\t0\nT80\t80\t0\t0\t0\t12\t25\t32\t25\t11\t0\nT100\t100\t0\t0\t0\t20\t39\t50\t40\t19\t0"]};
+<script>window.urDemo={"version": "UR-1.0.2", "maps": {"aggressive.txt": "ID\tName\tS0\tS10\tS20\tS40\tS60\tS80\tS110\tS140\tS160\nT0\t0%\t0\t0\t0\t0\t0\t0\t0\t0\t0\nT10\t10%\t0\t5\t5\t10\t5\t0\t0\t0\t0\nT25\t25%\t10\t20\t30\t35\t30\t20\t10\t5\t0\nT40\t40%\t20\t35\t50\t60\t50\t35\t20\t10\t5\nT60\t60%\t35\t55\t70\t80\t70\t55\t35\t20\t10\nT80\t80%\t50\t70\t85\t95\t90\t70\t50\t35\t20\nT100\t100%\t60\t80\t95\t100\t100\t85\t65\t45\t30\n", "conservative.txt": "ID\tName\tS0\tS10\tS20\tS40\tS60\tS80\tS110\tS140\tS160\nT0\t0%\t0\t0\t0\t0\t0\t0\t0\t0\t0\nT10\t10%\t0\t5\t5\t5\t0\t0\t0\t0\t0\nT25\t25%\t5\t15\t20\t20\t15\t10\t5\t0\t0\nT40\t40%\t10\t25\t35\t40\t30\t20\t10\t5\t0\nT60\t60%\t20\t40\t55\t60\t50\t35\t20\t10\t5\nT80\t80%\t30\t55\t70\t75\t65\t45\t30\t20\t10\nT100\t100%\t40\t65\t85\t90\t80\t60\t45\t30\t20", "danger.txt": "ID\tName\tS0\tS10\tS20\tS40\tS60\tS80\tS110\tS140\tS160\nT0\t0%\t0\t0\t5\t10\t15\t20\t25\t30\t35\nT10\t10%\t0\t5\t15\t30\t45\t55\t60\t65\t70\nT25\t25%\t0\t10\t35\t60\t75\t85\t90\t95\t95\nT40\t40%\t5\t15\t50\t75\t85\t92\t95\t98\t98\nT60\t60%\t5\t20\t60\t85\t95\t98\t100\t100\t100\nT80\t80%\t10\t25\t70\t90\t98\t100\t100\t100\t100\nT100\t100%\t10\t25\t75\t95\t100\t100\t100\t100\t100", "fwd.txt": "ID\tName\tS0\tS10\tS20\tS40\tS60\tS80\tS110\tS140\tS160\nT0\t0%\t0\t0\t0\t0\t0\t0\t0\t0\t0\nT10\t10%\t0\t0\t0\t0\t0\t0\t0\t0\t0\nT25\t25%\t0\t0\t0\t0\t0\t0\t0\t0\t0\nT40\t40%\t0\t0\t0\t0\t0\t0\t0\t0\t0\nT60\t60%\t0\t0\t0\t0\t0\t0\t0\t0\t0\nT80\t80%\t0\t0\t0\t0\t0\t0\t0\t0\t0\nT100\t100%\t0\t0\t0\t0\t0\t0\t0\t0\t0"}, "drafts": ["T\tThrottle\tS0\tS5\tS15\tS30\tS50\tS75\tS100\tS130\tS160\nT0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\nT10\t10\t0\t0\t0\t0\t0\t0\t0\t0\t0\nT25\t25\t0\t1\t2\t3\t2\t1\t0\t0\t0\nT40\t40\t2\t4\t7\t9\t8\t5\t2\t0\t0\nT60\t60\t6\t9\t14\t18\t16\t11\t6\t2\t0\nT80\t80\t12\t16\t23\t28\t25\t18\t11\t4\t0\nT100\t100\t18\t23\t32\t40\t36\t26\t16\t6\t0", "T\tThrottle\tS0\tS5\tS15\tS30\tS50\tS75\tS100\tS130\tS160\nT0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\nT10\t10\t0\t0\t0\t0\t0\t0\t0\t0\t0\nT25\t25\t0\t1\t3\t4\t3\t2\t1\t0\t0\nT40\t40\t3\t6\t10\t13\t12\t8\t4\t1\t0\nT60\t60\t10\t15\t22\t26\t24\t17\t10\t4\t0\nT80\t80\t18\t25\t34\t40\t37\t28\t18\t8\t0\nT100\t100\t26\t35\t46\t54\t51\t39\t26\t12\t0", "T\tThrottle\tS0\tS5\tS15\tS30\tS50\tS75\tS100\tS130\tS160\nT0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\nT10\t10\t0\t0\t0\t0\t0\t0\t0\t0\t0\nT25\t25\t0\t0\t1\t1\t1\t0\t0\t0\t0\nT40\t40\t2\t4\t6\t7\t6\t4\t2\t0\t0\nT60\t60\t12\t16\t21\t22\t20\t14\t8\t3\t0\nT80\t80\t30\t37\t43\t43\t40\t31\t20\t9\t0\nT100\t100\t46\t54\t60\t60\t55\t43\t30\t14\t0", "T\tThrottle\tS0\tS5\tS15\tS30\tS50\tS75\tS100\tS130\tS160\nT0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\nT10\t10\t0\t0\t0\t0\t0\t0\t0\t0\t0\nT25\t25\t0\t0\t1\t2\t3\t3\t2\t1\t0\nT40\t40\t1\t3\t6\t9\t12\t12\t9\t4\t0\nT60\t60\t4\t7\t12\t17\t22\t22\t17\t8\t0\nT80\t80\t8\t13\t20\t27\t34\t34\t26\t13\t0\nT100\t100\t14\t20\t28\t37\t46\t46\t36\t18\t0", "T\tThrottle\tS0\tS5\tS15\tS30\tS50\tS75\tS100\tS130\tS160\nT0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\nT10\t10\t0\t0\t0\t0\t0\t0\t0\t0\t0\nT25\t25\t0\t1\t1\t1\t1\t0\t0\t0\t0\nT40\t40\t2\t3\t4\t4\t3\t2\t1\t0\t0\nT60\t60\t5\t7\t9\t8\t6\t4\t2\t1\t0\nT80\t80\t9\t12\t15\t14\t11\t7\t4\t1\t0\nT100\t100\t14\t18\t22\t20\t16\t10\t6\t2\t0", "T\tThrottle\tS0\tS5\tS15\tS30\tS50\tS75\tS100\tS130\tS160\nT0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\nT10\t10\t0\t0\t0\t0\t0\t0\t0\t0\t0\nT25\t25\t0\t0\t0\t0\t0\t0\t0\t0\t0\nT40\t40\t2\t3\t2\t1\t0\t0\t0\t0\t0\nT60\t60\t12\t15\t12\t7\t3\t0\t0\t0\t0\nT80\t80\t32\t38\t32\t19\t8\t0\t0\t0\t0\nT100\t100\t54\t60\t51\t32\t14\t0\t0\t0\t0", "T\tThrottle\tS0\tS5\tS15\tS30\tS50\tS75\tS100\tS130\tS160\nT0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\nT10\t10\t0\t0\t0\t0\t0\t0\t0\t0\t0\nT25\t25\t0\t0\t0\t0\t1\t1\t1\t0\t0\nT40\t40\t0\t0\t0\t2\t5\t6\t4\t1\t0\nT60\t60\t0\t0\t0\t6\t13\t17\t13\t5\t0\nT80\t80\t0\t0\t0\t12\t25\t32\t25\t11\t0\nT100\t100\t0\t0\t0\t20\t39\t50\t40\t19\t0"]};
 // Standalone web preview. No device access, persistent settings or transport.
 (()=>{
 const {version,maps}=window.urDemo
@@ -337,7 +338,7 @@ let current='/maps/conservative.txt',table=files[current],cleared=false,raw=fals
 const modes=['STOCK','FWD','5050','6040','7030','8020','9010','SPEED','THROTTLE','MAP','RPM']
 const bind=['STOCK','MAP','SPEED','THROTTLE','RPM','FWD',...modes.slice(2,7),'MAP']
 const state={profile:1,mode:'MAP',bindings:[0,1,1,1,1,1,1,1],version,modeStored:true,connected:false,accent:0x287eff,protocol:2,running:1,ready:0}
-const trip={id:0,active:false,count:0,elapsed:0,limit:18000,reason:'idle',available:true,sensorTask:true,family:true,enabled:false,external:false,hot:0}
+const trip={id:0,active:false,count:0,elapsed:0,limit:18000,reason:'idle',available:true,sensorTask:true,family:true,enabled:false,external:false,hot:-1,driveReply:18,regulation:0,reaction:0,reactionAge:64,reactionCount:12,reactionMaxGap:1020,reactionInvalid:false,j492Ready:true}
 state.bench=false;state.bundleReady=true
 let start=0,rows=[], activeMap=JSON.parse(JSON.stringify(drafts[1]))
 function sample(t){
@@ -483,7 +484,7 @@ function reply(path,opt,q){
    const [,speed,gas,rpm,spec,actual,c,p,ta,pa]=sample(performance.now())
    const metric=(v,age,k)=>({value:v===-32768?null:v/k,age})
    return {...options,version,uptimeMs:Math.round(performance.now()),power:{usbHostActive:false,ignitionOn:true,wakeCause:'poweron'},mode:state.mode,can:{chassis:true,haldex:true,ready:true,lastChassisMs:6,lastHaldexMs:14,busFailure:false,speedAgeMs:9,pedalAgeMs:8,rpmAgeMs:7},frameDiag:{motor1:{ok:true,ageMs:8}},telemetry:{speed,rpm,throttle:gas/10,spec:spec/10,haldexEngagement:actual},canviewCaptureMode:raw,
-     trip:{...trip,metaComplete:true,metaCovered:rows.length,actual:{value:actual,age:10},clutchC:metric(c,ta,100),pumpA:metric(p,pa,1000)}}
+     trip:{...trip,metaComplete:true,metaCovered:rows.length,actual:{value:actual,age:10},clutchC:metric(c,ta,100),moduleC:metric(c===-32768?c:22,280,1),pumpA:metric(p,pa,1000)}}
  }
  if(path==='/api/ur/control'||path==='/api/mode'){
   if(post){
@@ -867,7 +868,7 @@ async function get(url,options={}){
  const txt=await res.text()
  let data
  try{data=JSON.parse(txt)}catch{data=txt}
- if(!res.ok||data?.ok===false)throw Error(reasons[data?.reason]||data?.error||udsError(data)||(res.status===409?'Выбери STOCK и повтори.':'Нет ответа · '+res.status))
+ if(!res.ok||data?.ok===false)throw Error(readyReason(data?.reason)||data?.error||udsError(data)||(res.status===409?'Выбери STOCK и повтори.':'Нет ответа · '+res.status))
  return data
 }
 function post(url,data={},timeout=7000){return get(url,{method:'POST',headers:{'Content-Type':'application/json','X-UR-Control':'2'},body:JSON.stringify(data),timeout})}
@@ -940,7 +941,7 @@ function mountRC6(){
  const trace=$('plot').closest('.trace')
  const block=el('div',null,'v6')
  block.innerHTML=`<div id="j492">
- <div class="cols2"><div><small>Температура муфты</small><strong id="clutchC">—</strong><small class="age" id="clutchAge">2BF1</small></div>
+ <div class="cols2"><div><small>Температура J492</small><strong id="clutchC">—</strong><small class="age" id="clutchAge">2BF1</small></div>
  <div><small>Ток насоса</small><strong id="pumpA">—</strong><small class="age" id="pumpAge">2BE6</small></div></div>
  <div class="split"><small id="readMode">Ожидание J492</small><button id="sampleToggle" disabled>Опрос J492</button></div></div>
  <div id="logQuick" class="split"><div><b id="quickTime">Лог карты</b><small id="quickCount">Скорость, педаль, отклик</small></div><button id="tripLink" data-open="logs">К записи →</button></div>`
@@ -954,7 +955,7 @@ function mountRC6(){
  <div class="row"><button id="tripToggle" class="primary" disabled>Начать лог</button><button id="tripDownload" disabled>Скачать CSV</button></div>
  <p id="tripNote" role="status" class="sub"></p>
  <div id="tripReview"></div>
- <details><summary>Что входит в лог</summary><p class="sub">Время, профиль, режим, скорость, педаль, обороты, запрос и отклик, нагрев муфты, ток насоса, возраст данных, состояние CAN и границы ячеек карты. Пустое поле означает отсутствие свежего значения. Для показаний J492 нужен внешний опрос или кнопка «Опрос J492» на главной.</p></details>`
+ <details><summary>Что входит в лог</summary><p class="sub">Время, профиль, режим, скорость, педаль, обороты, запрос и отклик, температура 2BF1, ток насоса, возраст данных, состояние CAN и границы ячеек карты. Пустое поле означает отсутствие свежего значения. Для показаний J492 нужен внешний опрос или кнопка «Опрос J492» на главной.</p></details>`
  document.querySelector('[data-view=logs]').prepend(box)
  $('diagResult').classList.add('v6')
  const dids=el('details');dids.id='rawDids'
@@ -970,8 +971,8 @@ function mountRC6(){
  if(from?.tagName==='H3')from.remove()
  group.insertBefore(dids,$('did'))
  const buttons=$('did').nextElementSibling
- dids.append($('did'),buttons)
- $('did').placeholder='Например, 2BF1 или 2BE6'
+ dids.append(el('p','Температура блока — 028D. Для разовой проверки введи 028D и нажми «Прочитать DID». Канал 2BF1 показан на главной. По этим значениям нельзя определить, сработала ли термозащита.','sub'),$('did'),buttons)
+ $('did').placeholder='028D, 2BF1 или 2BE6'
  $('capture').parentElement.nextElementSibling.textContent='Диагностическая запись CAN включает STOCK. Для настройки карты открой «Журналы» → «Лог для настройки карты».'
 }
 mountRC6()
@@ -989,7 +990,6 @@ function tripPaint(d){
    display(age,label+(ok?' · '+numRu(item.age/1000,1)+' с':' · нет данных'))
  }
  read('clutchC','clutchAge','2BF1','°C',1);read('pumpA','pumpAge','2BE6','А',3)
- $('clutchC').classList.toggle('hot',s?.hot===1)
  const monitor=$('sampleToggle')
  monitor.disabled=diagReading||!online||(!s.enabled&&(!usable||!s.sensorTask||s.external||d.haldexGeneration!==5))
  monitor.textContent=s?.enabled?'Выключить опрос':'Опрос J492'
@@ -1017,7 +1017,7 @@ action('sampleToggle',async()=>{
  if(diagReading)return
  const op=tripData.enabled?'off':'on'
  if(op==='on'){
-  if(!confirm('Читать температуру муфты и ток насоса через UDS? Включай на стоянке без другого диагностического прибора. С внешним опросом плата слушает CAN.'))return
+  if(!confirm('Читать температуру 2BF1 и ток насоса через UDS? Включай на стоянке без другого диагностического прибора. С внешним опросом плата слушает CAN.'))return
   diagReading=true
   let p
   try{p=await post('/api/uds/probe',{},12000)}finally{diagReading=false}
@@ -1042,7 +1042,7 @@ function logCSV(rows,id){
  const val=(v,n=1)=>known(v)?v/n:''
  for(const [ms,v,gas,rpm,q,a,t,p,ta,pa,aa,slot,mode,b,f,...cells] of rows){
    lines.push([sim?'DEMO':'J492',id,ms,labels[slot]||'DIRECT',nativeModes[mode]||mode,kinds[b]||b,val(v),val(gas,10),val(rpm),val(q,10),val(a),known(q)&&known(a)?(q-a*10)/10:'',val(t,100),val(p,1000),val(ta),val(pa),val(aa),
-    f&1,(f>>1)&1,known(a)?(f>>2)&1:'',(f>>3)&1,(f>>4)&1,(f>>5)&1,(f>>6)&1,...cells.map(i=>i===255?'':i)].join(';'))
+    f&1,(f>>1)&1,known(a)&&(f&4)?1:'',(f>>3)&1,(f>>4)&1,(f>>5)&1,(f>>6)&1,...cells.map(i=>i===255?'':i)].join(';'))
  }
  return '\ufeff'+lines.join('\r\n')+'\r\n'
 }
@@ -1465,6 +1465,17 @@ function selectionButtons(){
    l.append(sel);$('bind').append(l)
  })
 }
+// Keep UDP v2 reason numbers. Explain only the J492 conditions that block selection.
+function readyReason(code){
+ const d=lastData, s=d?.trip
+ if(code===4&&d?.haldexGeneration===5&&d.can?.chassis&&d.can?.haldex&&!d.can.busFailure&&s){
+   if(s.reaction===1)return 'Ограничение J492. Проверь ошибки блока AWD.'
+   if(s.regulation===2)return 'J492 сообщает об отсутствии момента.'
+   if(s.regulation!==0)return 'Нет подтверждения регулирования J492 по 0x118.'
+   if(s.j492Ready)return 'Статус J492 изменился. Дождись обновления.'
+ }
+ return reasons[code]
+}
 function paint(s){
  lastState=s
  const fault=s.dashStorage===false,unpaired=s.dashBound===false,online=s.connected&&!fault&&!unpaired
@@ -1484,8 +1495,8 @@ function paint(s){
    if(id==='named')b.firstElementChild.textContent=kinds[s.bindings[i]]
  })
  all('#bind select').forEach((b,i)=>{b.disabled=block||s.profile===i+1;b.value=s.bindings[i+1]})
- const warning=s.bundleReady===false?'Хранилище недоступно. '+(s.mode==='STOCK'?'Сейчас STOCK. ':'')+'Сохранение не подтверждено. После восстановления возможен возврат прежнего режима.':s.modeStored===false?'Ошибка памяти. После перезапуска возможен возврат к предыдущему режиму.':s.resumePending?'Режим сохранён. Кадры проходят без изменений. '+(reasons[s.ready]||'Ожидание CAN.'):fault?'Ошибка памяти привязки. Связь с Dash отключена.':''
- const alert=s.busy?reasons[9]:warning|| (s.bench?'Стенд USB · Сон приостановлен':reasons[s.ready]||'')
+ const warning=s.bundleReady===false?'Хранилище недоступно. '+(s.mode==='STOCK'?'Сейчас STOCK. ':'')+'Сохранение не подтверждено. После восстановления возможен возврат прежнего режима.':s.modeStored===false?'Ошибка памяти. После перезапуска возможен возврат к предыдущему режиму.':s.resumePending?'Режим сохранён. Кадры проходят без изменений. '+(readyReason(s.ready)||'Ожидание CAN.'):fault?'Ошибка памяти привязки. Связь с Dash отключена.':''
+ const alert=s.busy?reasons[9]:warning|| (s.bench?'Стенд USB · Сон приостановлен':readyReason(s.ready)||'')
  $('alertBox').hidden=!alert
  $('alertBox').textContent=alert
  $('alertBox').classList.toggle('usbBench',!!s.bench&&!s.busy&&!warning)
@@ -1523,10 +1534,20 @@ function telemetry(d){
  else chart.push([q,a])
  if(chart.length>50)chart.shift()
  ;['plot','response'].forEach((id,j)=>$(id).setAttribute('d',chart.map((v,i)=>!known(v[j])?'':(i&&known(chart[i-1][j])?'L':'M')+((50-chart.length+i)*320/49)+' '+(65-.62*v[j])).join(' ')))
- const status=[['Шина автомобиля',can.chassis?'На связи':'Нет данных',can.chassis?'gn':'am'],['Шина муфты',can.haldex?'На связи':'Нет данных',can.haldex?'gn':'am'],['Термозащита',a==null?'—':t.tempProtection?'Активна':'Нет флага',t.tempProtection?'rd':''],['Калибровка',learn.active?'Выполняется':learn.tableValid?'Готова':'Базовый расчёт']]
+ const gen5=d.haldexGeneration===5, trip=d.trip
+ const thermal=a==null?null:gen5?(trip?.hot===1?true:null):t.tempProtection
+ const status=[['Шина автомобиля',can.chassis?'На связи':'Нет данных',can.chassis?'gn':'am'],['Шина муфты',can.haldex?'На связи':'Нет данных',can.haldex?'gn':'am'],['Термозащита',a==null?'—':thermal==null?'Неизвестно':thermal?'Активна':'Нет флага',thermal?'rd':''],['Калибровка',learn.active?'Выполняется':learn.tableValid?'Готова':'Базовый расчёт']]
  if(offline)for(const row of status){row[1]='—';row[2]=''}
  cards('health',status)
- cards('testStatus',[...status,['Муфта',a==null?'—':t.couplingOpen?'Открыта':'Нет флага открытия'],['Триггер',offline?'—':d.modeTrigger?.active?'Активен':'Не активен']])
+ const reg=a==null?-1:trip?.regulation, reaction=trip?.reaction
+ const clutch=gen5?['Статус J492',reg===0?'Регулирование':reg===2?'Нет момента':reg>0?'Неизвестен':'—',reg>0?'am':'']:['Муфта',a==null?'—':t.couplingOpen?'Открыта':'Нет флага открытия']
+ const check=[...status,clutch,['Триггер',offline?'—':d.modeTrigger?.active?'Активен':'Не активен']]
+ if(gen5){
+   const heat=trip?.moduleC, ok=can.haldex&&can.chassis&&!can.busFailure
+   check.push(['Блок · 028D',ok&&known(heat?.value)?numRu(heat.value)+' °C · '+numRu(heat.age/1000,1)+' с':'Нет данных'],
+     ['Реакция J492',!ok?'—':reaction===1?'Есть':reaction===0?'Нет флага':'Нет данных',ok&&reaction===1?'rd':''])
+ }
+ cards('testStatus',check)
  cards('sensors',(d.dashboardSignals||[]).filter(v=>v.mapped).map(v=>[v.label||v.signalId,v.display]))
  display('gen',offline?'—':d.haldexGeneration?'Gen '+d.haldexGeneration:'Не выбрано')
  display('learnState',offline?'—':learn.active?'Шаг '+learn.progress:learn.tableValid?'Таблица получена':'Калибровка отсутствует')
@@ -2198,7 +2219,12 @@ const serviceUI=(()=>{
   const leases=int(net?.apLeases),clients=int(net?.apClients),attempts=int(net?.apAttempts),repairs=int(net?.dhcpRepairs)
   const pending=s.resumePending===true
   const mode=nativeModes.includes(s.mode)?s.mode:'—'
-  const hot=d.trip?.hot===1
+  const hot=feedback&&d.trip?.hot===1
+  const reaction=hx&&rx?d.trip?.reaction:null
+  const gap=int(d.trip?.reactionMaxGap), reactionAge=int(d.trip?.reactionAge)
+  const last=reactionAge===null?'не получен':
+    (reaction===0||reaction===1?'':'устарел, ')+reactionAge+' мс'+(gap!==null?' · макс. интервал '+gap+' мс':'')
+  const detail=d.trip?.reactionInvalid?'неверная длина · последний корректный кадр '+last:last
   const txText=sent===null?'Нет данных о TX в выборке.':fresh(sent)?'К муфте TX · '+sent+' мс.':'В выборке TX старше 500 мс.'
   if(s.bundleReady===false)headline('Ошибка хранилища',warn,'Не удалось подтвердить карты или назначения. Прежний режим может вернуться после восстановления памяти.')
   else if(!healthy)headline('Проверь CAN',warn,c.busFailure?'Контроллер сообщает об ошибке шины.':'CAN-контроллеры ещё не готовы.')
@@ -2207,7 +2233,9 @@ const serviceUI=(()=>{
   else if(idle)headline('Стенд USB',hint,'Без автомобиля отсутствие кадров ожидаемо. Сон приостановлен.')
   else if(!rx)headline('Нет данных автомобиля',warn,'Нет свежих входящих кадров. Проверь питание и соединение шины автомобиля.')
   else if(!hx)headline('Нет ответа муфты',warn,fresh(sent)?'Видна передача к муфте, но свежих входящих кадров нет. Проверь питание J492 и соединения.':'Проверь питание J492 и соединение шины муфты.')
+  else if(reaction===1)headline('Ограничение J492',warn,'Блок сообщил об ограничении. Проверь ошибки AWD.')
   else if(!feedback)headline('Ожидание J492',warn,'Обе шины активны. Нет свежего подтверждения статуса муфты в 0x118.')
+  else if(d.trip.regulation!==0)headline('Проверь J492',warn,d.trip.regulation===2?'Блок сообщает об отсутствии момента.':'Статус регулирования не распознан.')
   else if(!readyInputs)headline('Проверь входы CAN',warn,'Часть сигналов отсутствует или устарела. Посмотри возраст данных ниже.')
   else if(pending)headline('Ожидание режима',warn,reasons[s.ready]||'Контроллер ожидает условий для восстановления.')
   else headline('Обе шины на связи',good,'J492 передаёт свежие данные. Проверяем только обмен сообщениями.')
@@ -2216,7 +2244,8 @@ const serviceUI=(()=>{
   car(rx?'RX · '+age(c.lastChassisMs):'Нет свежих RX',rx?good:idle?off:warn,
    rx?'Поступают кадры автомобиля.':idle?'На столе шина может быть отключена.':c.lastChassisMs>0?'Последний приём '+c.lastChassisMs+' мс назад.':'Нет подтверждённых входящих кадров.')
   awd(hx?'RX · '+age(c.lastHaldexMs):'Нет свежих RX',feedback?good:idle?off:warn,
-   txText+' '+(feedback?'Статус 0x118 · '+age(val.age)+'.':!rx?'Для проверки 0x118 нужны обе шины.':'Нет свежего статуса 0x118.'))
+   txText+' '+(feedback?'Статус 0x118 · '+age(val.age)+'.':!rx?'Для проверки 0x118 нужны обе шины.':'Нет свежего статуса 0x118.')+
+   (hx&&rx&&gen===5?' Дополнительный статус 0x17F0000F · '+detail+'.':''))
   inputs(!rx?'Ожидание':!readyInputs?'Проверь':rpmOnly?'Без оборотов':'Актуальны',!rx?off:!readyInputs?warn:rpmOnly?hint:good,
    rx?['Скорость','Педаль','Обороты'].map((k,i)=>k+' · '+age(speeds[i])).join(' / '):'Скорость, педаль и обороты проверяются при наличии данных автомобиля.')
   ap(!net?fetching?'Проверка…':'Нет данных':!net.apReady?'Точка не готова':leases?'Адрес выдан':'Точка активна',!net?off:!net.apReady?warn:leases?good:hint,
@@ -2228,7 +2257,10 @@ const serviceUI=(()=>{
   summary={format:'UR-Haldex/check-v1',demo:sim,firmware:/^UR-\d+\.\d+\.\d+(?:-rc\d+)?$/.test(s.version)?s.version:null,
     generation:gen,mode,bundleReady:bool(s.bundleReady),modeStored:bool(s.modeStored),uptimeMs:int(d.uptimeMs),bench:usb,ignition:bool(p.ignitionOn),restorePending:pending,
     can:{ready:bool(c.ready),fault:bool(c.busFailure),chassis:rx,haldex:hx,chassisAgeMs:rx?c.lastChassisMs:null,
-      haldexAgeMs:hx?c.lastHaldexMs:null,sampledTxAgeMs:sent,j492AgeMs:feedback?val.age:null,thermal:feedback?hot:null,
+      haldexAgeMs:hx?c.lastHaldexMs:null,sampledTxAgeMs:sent,j492AgeMs:feedback?val.age:null,thermal:hot?true:null,
+      regulation:feedback&&[0,1,2,3].includes(d.trip.regulation)?d.trip.regulation:null,
+      reaction:reaction===0||reaction===1?reaction:null,
+      reactionAgeMs:reactionAge,reactionMaxGapMs:gap,reactionCount:int(d.trip?.reactionCount),reactionInvalid:bool(d.trip?.reactionInvalid),
       speedAgeMs:speeds[0],pedalAgeMs:speeds[1],rpmAgeMs:speeds[2]},
     wifi:net?{ready:bool(net.apReady),clients,leases,attempts,repairs}:null,
     display:{protocol:int(s.protocol),bound:bool(s.dashBound),connected:bool(s.connected),storage:bool(s.dashStorage)}}
@@ -2459,12 +2491,12 @@ const journeyUI=(()=>{
     <input id="position" type="range" min="0" max="1" value="0" step="1" aria-label="Положение на графике">
     <div id="ruler" class="jp"></div>
     <div id="levels"></div>
-    <div class="jlegend"><span style="color:#ffb964">Муфта, °C</span><span style="color:#54dfc2">Насос, А</span></div>
-    <canvas id="sensorsGraph" role="img" aria-label="Температура муфты и ток насоса поездки A"></canvas>
+    <div class="jlegend"><span style="color:#ffb964">2BF1, °C</span><span style="color:#54dfc2">Насос, А</span></div>
+    <canvas id="sensorsGraph" role="img" aria-label="Температура 2BF1 и ток насоса поездки A"></canvas>
     <small id="channels"></small>
     <div class="jtitle">Сопоставимые пары</div>
     <select id="phase" aria-label="Фильтр запроса"><option value="all">Все свежие пары</option><option value="steady">Ровный запрос</option><option value="step">Переходные участки</option></select>
-    <small>Для ровного запроса изменение за 0,5 с не превышает 2 п.п. Паузы и срабатывания защиты исключаются из расчёта.</small>
+    <small>Для ровного запроса изменение за 0,5 с не превышает 2 п.п. Строки с паузой или сохранённым флагом защиты исключены. На Gen 5 по логу нельзя судить о перегреве.</small>
     <div id="compareStats" class="jstats"></div>
     <div id="areaPanel">
       <div class="jtitle">Покрытие карты</div>
@@ -2544,6 +2576,8 @@ const journeyUI=(()=>{
      same(job)
      if(check.apSsid!==c.apSsid){partial=null;throw Error('Сменилась плата')}
      const data=U.make(rows,t.id,source(),meta)
+     data.temperatureDid='2BF1'
+     data.thermalSource=null
      const base='KULT-Haldex-'+(sim?'DEMO-':'')+t.id
      if(op==='csv'){
        download(base+'.csv',logCSV(rows,t.id))
@@ -2584,7 +2618,7 @@ const journeyUI=(()=>{
      if(s.pump!=null)peakA=Math.max(peakA??0,s.pump)
    }
    for(const [k,g] of groups)add('td',[k,g.len,g.n,fmt(g.n?g.sum/g.n:null)])
-   wrap.replaceChildren(el('h3','Сводка записи'),table,el('small','Пики · муфта '+fmt(peakT)+' °C · насос '+fmt(peakA,3)+' А'))
+   wrap.replaceChildren(el('h3','Сводка записи'),table,el('small','Пики · 2BF1 '+fmt(peakT)+' °C · насос '+fmt(peakA,3)+' А'))
    const top=[...cellGaps.values()].filter(c=>c.n>=5).sort((a,b)=>b.total/b.n-a.total/a.n).slice(0,5)
    if(top.length){
      const details=el('details'),areas=el('table',null,'tbl')

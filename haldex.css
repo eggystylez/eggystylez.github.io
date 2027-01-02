@@ -14,3 +14,5 @@
   #updates article{grid-template-columns:1fr;gap:22px}
   .check{border-left:0;border-top:1px solid var(--line);padding:22px 0 0}
 }
+
+.release#candidate{margin-top:22px;border-top:1px solid var(--line);padding-top:22px}.release .link{overflow-wrap:anywhere}
